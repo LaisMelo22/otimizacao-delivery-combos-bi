@@ -1,0 +1,69 @@
+item_base,item_sugerido,suporte,confianca,lift
+Burger Clássico Salad,Suco Natural 400ml,0.1468,0.4973,3.39
+Suco Natural 400ml,Burger Clássico Salad,0.1468,1.0,3.39
+Burger Clássico Salad,Onion Rings,0.1628,0.5518,3.39
+Onion Rings,Burger Clássico Salad,0.1628,1.0,3.39
+"Onion Rings, Suco Natural 400ml",Burger Clássico Salad,0.081,1.0,3.39
+Burger Clássico Salad,"Onion Rings, Suco Natural 400ml",0.081,0.2745,3.39
+Suco Natural 400ml,"Burger Clássico Salad, Onion Rings",0.081,0.552,3.39
+Onion Rings,"Burger Clássico Salad, Suco Natural 400ml",0.081,0.4974,3.39
+Onion Rings,Suco Natural 400ml,0.081,0.4974,3.39
+Suco Natural 400ml,Onion Rings,0.081,0.552,3.39
+"Burger Clássico Salad, Onion Rings",Suco Natural 400ml,0.081,0.4974,3.39
+"Burger Clássico Salad, Suco Natural 400ml",Onion Rings,0.081,0.552,3.39
+"Batata Rústica G, Refrigerante 350ml",Burger Duplo Cheddar,0.2125,0.7951,1.76
+Burger Duplo Cheddar,"Batata Rústica G, Refrigerante 350ml",0.2125,0.4701,1.76
+Burger Duplo Cheddar,Batata Rústica G,0.3258,0.7209,1.75
+Batata Rústica G,Burger Duplo Cheddar,0.3258,0.7888,1.75
+Batata Rústica G,"Burger Duplo Cheddar, Refrigerante 350ml",0.2125,0.5144,1.75
+"Burger Duplo Cheddar, Refrigerante 350ml",Batata Rústica G,0.2125,0.7216,1.75
+"Burger Duplo Cheddar, Milkshake Chocolate, Refrigerante 350ml",Batata Rústica G,0.0521,0.711,1.72
+Batata Rústica G,"Burger Duplo Cheddar, Milkshake Chocolate, Refrigerante 350ml",0.0521,0.1261,1.72
+Batata Rústica G,"Burger Duplo Cheddar, Milkshake Chocolate",0.0818,0.1981,1.72
+"Burger Duplo Cheddar, Milkshake Chocolate",Batata Rústica G,0.0818,0.7116,1.72
+"Burger Duplo Cheddar, Milkshake Chocolate","Batata Rústica G, Refrigerante 350ml",0.0521,0.4529,1.69
+"Batata Rústica G, Refrigerante 350ml","Burger Duplo Cheddar, Milkshake Chocolate",0.0521,0.1949,1.69
+Burger Duplo Cheddar,"Batata Rústica G, Milkshake Chocolate, Refrigerante 350ml",0.0521,0.1152,1.68
+"Batata Rústica G, Milkshake Chocolate, Refrigerante 350ml",Burger Duplo Cheddar,0.0521,0.7576,1.68
+"Batata Rústica G, Milkshake Chocolate",Burger Duplo Cheddar,0.0818,0.7536,1.67
+Burger Duplo Cheddar,"Batata Rústica G, Milkshake Chocolate",0.0818,0.181,1.67
+"Batata Rústica G, Milkshake Chocolate","Burger Duplo Cheddar, Refrigerante 350ml",0.0521,0.4797,1.63
+"Burger Duplo Cheddar, Refrigerante 350ml","Batata Rústica G, Milkshake Chocolate",0.0521,0.1769,1.63
+Chicken Crispy Burger,Milkshake Chocolate,0.0782,0.3091,1.6
+Milkshake Chocolate,Chicken Crispy Burger,0.0782,0.4047,1.6
+Refrigerante 350ml,"Batata Rústica G, Burger Duplo Cheddar",0.2125,0.4746,1.46
+"Batata Rústica G, Burger Duplo Cheddar",Refrigerante 350ml,0.2125,0.6522,1.46
+Burger Duplo Cheddar,Refrigerante 350ml,0.2945,0.6515,1.46
+Refrigerante 350ml,Burger Duplo Cheddar,0.2945,0.6577,1.46
+Refrigerante 350ml,Batata Rústica G,0.2672,0.5969,1.44
+Batata Rústica G,Refrigerante 350ml,0.2672,0.647,1.44
+"Batata Rústica G, Burger Duplo Cheddar, Milkshake Chocolate",Refrigerante 350ml,0.0521,0.6365,1.42
+Refrigerante 350ml,"Batata Rústica G, Burger Duplo Cheddar, Milkshake Chocolate",0.0521,0.1163,1.42
+"Burger Duplo Cheddar, Milkshake Chocolate",Refrigerante 350ml,0.0732,0.637,1.42
+Refrigerante 350ml,"Burger Duplo Cheddar, Milkshake Chocolate",0.0732,0.1636,1.42
+Refrigerante 350ml,Milkshake Chocolate,0.1216,0.2715,1.41
+Milkshake Chocolate,Refrigerante 350ml,0.1216,0.6294,1.41
+"Batata Rústica G, Milkshake Chocolate",Refrigerante 350ml,0.0688,0.6332,1.41
+Refrigerante 350ml,"Batata Rústica G, Milkshake Chocolate",0.0688,0.1535,1.41
+Refrigerante 350ml,"Batata Rústica G, Chicken Crispy Burger",0.0548,0.1223,1.4
+"Batata Rústica G, Chicken Crispy Burger",Refrigerante 350ml,0.0548,0.6275,1.4
+"Milkshake Chocolate, Refrigerante 350ml",Batata Rústica G,0.0688,0.5655,1.37
+Batata Rústica G,"Milkshake Chocolate, Refrigerante 350ml",0.0688,0.1664,1.37
+Milkshake Chocolate,Batata Rústica G,0.1086,0.5621,1.36
+Batata Rústica G,Milkshake Chocolate,0.1086,0.2629,1.36
+Refrigerante 350ml,Chicken Crispy Burger,0.1532,0.3423,1.35
+Chicken Crispy Burger,Refrigerante 350ml,0.1532,0.6059,1.35
+Milkshake Chocolate,"Batata Rústica G, Refrigerante 350ml",0.0688,0.3559,1.33
+"Batata Rústica G, Refrigerante 350ml",Milkshake Chocolate,0.0688,0.2572,1.33
+"Milkshake Chocolate, Refrigerante 350ml",Burger Duplo Cheddar,0.0732,0.6025,1.33
+Burger Duplo Cheddar,"Milkshake Chocolate, Refrigerante 350ml",0.0732,0.1621,1.33
+Burger Duplo Cheddar,Milkshake Chocolate,0.115,0.2544,1.32
+Milkshake Chocolate,Burger Duplo Cheddar,0.115,0.5953,1.32
+"Batata Rústica G, Burger Duplo Cheddar","Milkshake Chocolate, Refrigerante 350ml",0.0521,0.1598,1.31
+"Milkshake Chocolate, Refrigerante 350ml","Batata Rústica G, Burger Duplo Cheddar",0.0521,0.4284,1.31
+Milkshake Chocolate,"Batata Rústica G, Burger Duplo Cheddar",0.0818,0.4236,1.3
+"Batata Rústica G, Burger Duplo Cheddar",Milkshake Chocolate,0.0818,0.2512,1.3
+Milkshake Chocolate,"Burger Duplo Cheddar, Refrigerante 350ml",0.0732,0.3792,1.29
+"Burger Duplo Cheddar, Refrigerante 350ml",Milkshake Chocolate,0.0732,0.2487,1.29
+"Batata Rústica G, Burger Duplo Cheddar, Refrigerante 350ml",Milkshake Chocolate,0.0521,0.2451,1.27
+Milkshake Chocolate,"Batata Rústica G, Burger Duplo Cheddar, Refrigerante 350ml",0.0521,0.2696,1.27
