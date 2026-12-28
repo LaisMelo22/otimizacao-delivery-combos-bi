@@ -1,0 +1,9 @@
+id_produto,nome_produto,categoria,preco_unitario,custo_unitario
+1,Burger Duplo Cheddar,Principal,34.9,14.5
+2,Burger Clássico Salad,Principal,26.9,10.8
+3,Chicken Crispy Burger,Principal,29.9,11.2
+4,Batata Rústica G,Acompanhamento,15.9,4.5
+5,Onion Rings,Acompanhamento,16.9,5.2
+6,Refrigerante 350ml,Bebida,8.0,2.4
+7,Suco Natural 400ml,Bebida,11.0,3.8
+8,Milkshake Chocolate,Sobremesa,19.9,6.5

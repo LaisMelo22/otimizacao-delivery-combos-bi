@@ -1,0 +1,2501 @@
+id_cliente,bairro,data_cadastro,segmento
+1,Gruta,2025-06-28,Em Risco
+2,Farol,2025-07-25,VIP
+3,Benedito Bentes,2025-01-12,Novo
+4,Gruta,2025-10-03,VIP
+5,Jatiúca,2025-06-30,VIP
+6,Benedito Bentes,2025-08-30,Recorrente
+7,Benedito Bentes,2025-08-04,Recorrente
+8,Gruta,2025-09-08,Recorrente
+9,Ponta Verde,2025-10-26,Novo
+10,Jatiúca,2025-05-06,Recorrente
+11,Gruta,2025-08-05,Em Risco
+12,Jatiúca,2025-11-02,Novo
+13,Jatiúca,2025-10-12,VIP
+14,Benedito Bentes,2025-07-04,Recorrente
+15,Farol,2025-02-08,Recorrente
+16,Jatiúca,2025-08-11,VIP
+17,Antares,2025-07-03,Em Risco
+18,Benedito Bentes,2025-06-27,Recorrente
+19,Ponta Verde,2025-10-21,Recorrente
+20,Farol,2025-12-06,Recorrente
+21,Antares,2025-05-31,Novo
+22,Antares,2025-05-06,Recorrente
+23,Ponta Verde,2025-10-28,Recorrente
+24,Farol,2025-11-04,Recorrente
+25,Benedito Bentes,2025-12-02,VIP
+26,Centro,2025-08-22,Recorrente
+27,Farol,2025-01-08,Recorrente
+28,Ponta Verde,2025-12-07,Recorrente
+29,Antares,2025-05-09,VIP
+30,Benedito Bentes,2025-09-21,Em Risco
+31,Farol,2025-06-06,Recorrente
+32,Centro,2025-12-18,VIP
+33,Centro,2025-12-24,Recorrente
+34,Jatiúca,2025-01-05,Recorrente
+35,Jatiúca,2025-03-27,Recorrente
+36,Gruta,2025-06-24,Recorrente
+37,Ponta Verde,2025-10-17,VIP
+38,Farol,2025-07-12,Em Risco
+39,Farol,2025-11-07,Novo
+40,Gruta,2025-04-29,Recorrente
+41,Antares,2025-08-06,Recorrente
+42,Antares,2025-04-24,Novo
+43,Gruta,2025-05-25,Novo
+44,Antares,2025-01-26,Recorrente
+45,Jatiúca,2025-05-16,Novo
+46,Farol,2025-10-30,Novo
+47,Gruta,2025-08-20,Recorrente
+48,Farol,2025-03-17,Recorrente
+49,Centro,2025-11-24,VIP
+50,Jatiúca,2025-12-11,Recorrente
+51,Benedito Bentes,2025-10-29,Em Risco
+52,Jatiúca,2025-10-16,Recorrente
+53,Gruta,2025-01-01,VIP
+54,Benedito Bentes,2025-05-27,Em Risco
+55,Centro,2025-10-14,Recorrente
+56,Gruta,2025-05-22,Recorrente
+57,Ponta Verde,2025-02-22,VIP
+58,Farol,2025-10-31,Novo
+59,Centro,2025-03-10,Recorrente
+60,Farol,2025-12-27,Recorrente
+61,Antares,2025-03-31,Recorrente
+62,Ponta Verde,2025-08-08,Novo
+63,Ponta Verde,2025-07-11,Em Risco
+64,Centro,2025-03-04,Recorrente
+65,Ponta Verde,2025-03-14,Recorrente
+66,Benedito Bentes,2025-06-10,Em Risco
+67,Ponta Verde,2025-06-18,Recorrente
+68,Farol,2025-03-30,Em Risco
+69,Farol,2025-06-25,Recorrente
+70,Gruta,2025-09-26,Novo
+71,Farol,2025-03-14,VIP
+72,Gruta,2025-09-02,Recorrente
+73,Farol,2025-03-18,VIP
+74,Benedito Bentes,2025-06-08,Em Risco
+75,Gruta,2025-11-20,VIP
+76,Jatiúca,2025-04-08,Recorrente
+77,Antares,2025-04-12,Em Risco
+78,Centro,2025-05-12,Recorrente
+79,Farol,2025-04-12,Recorrente
+80,Ponta Verde,2025-01-19,Em Risco
+81,Farol,2025-03-23,Novo
+82,Ponta Verde,2025-10-06,VIP
+83,Antares,2025-12-05,Em Risco
+84,Antares,2025-12-31,VIP
+85,Antares,2025-11-27,Recorrente
+86,Ponta Verde,2025-05-09,VIP
+87,Farol,2025-12-10,Recorrente
+88,Antares,2025-11-06,Em Risco
+89,Benedito Bentes,2025-03-30,Novo
+90,Gruta,2025-08-01,Novo
+91,Ponta Verde,2025-05-23,Recorrente
+92,Ponta Verde,2025-03-06,Recorrente
+93,Farol,2025-03-17,Recorrente
+94,Ponta Verde,2025-07-18,VIP
+95,Ponta Verde,2025-05-23,Recorrente
+96,Antares,2025-11-12,Recorrente
+97,Farol,2025-04-03,Novo
+98,Antares,2025-11-01,Recorrente
+99,Gruta,2025-08-12,Recorrente
+100,Gruta,2025-10-18,Novo
+101,Antares,2025-04-12,Recorrente
+102,Gruta,2025-09-24,Novo
+103,Farol,2025-12-21,Novo
+104,Centro,2025-04-20,Recorrente
+105,Antares,2025-11-26,Novo
+106,Benedito Bentes,2025-09-22,VIP
+107,Benedito Bentes,2025-01-03,VIP
+108,Ponta Verde,2025-03-26,Recorrente
+109,Gruta,2025-10-09,Em Risco
+110,Benedito Bentes,2025-11-24,Recorrente
+111,Ponta Verde,2025-10-31,Recorrente
+112,Centro,2025-04-27,Em Risco
+113,Farol,2025-08-09,Novo
+114,Farol,2025-06-03,Em Risco
+115,Farol,2025-06-02,Novo
+116,Benedito Bentes,2025-01-12,Recorrente
+117,Centro,2025-05-13,Novo
+118,Benedito Bentes,2025-10-31,VIP
+119,Gruta,2025-10-20,Recorrente
+120,Benedito Bentes,2025-10-27,VIP
+121,Centro,2025-08-16,Recorrente
+122,Centro,2025-09-28,Recorrente
+123,Gruta,2025-02-12,Novo
+124,Centro,2025-12-09,Recorrente
+125,Centro,2025-11-22,Em Risco
+126,Farol,2025-10-29,Recorrente
+127,Gruta,2025-12-30,VIP
+128,Jatiúca,2025-01-21,VIP
+129,Jatiúca,2025-04-17,Recorrente
+130,Centro,2025-12-02,Recorrente
+131,Jatiúca,2025-10-30,Novo
+132,Jatiúca,2025-04-27,Novo
+133,Centro,2025-05-04,Novo
+134,Jatiúca,2025-10-08,Recorrente
+135,Benedito Bentes,2025-10-19,Recorrente
+136,Ponta Verde,2025-07-22,Recorrente
+137,Gruta,2025-02-20,Recorrente
+138,Ponta Verde,2025-09-28,Recorrente
+139,Centro,2025-11-20,Recorrente
+140,Farol,2025-10-04,VIP
+141,Gruta,2025-05-21,Novo
+142,Centro,2025-10-02,Novo
+143,Farol,2025-10-17,VIP
+144,Ponta Verde,2025-11-30,Recorrente
+145,Centro,2025-02-21,Recorrente
+146,Gruta,2025-01-27,Recorrente
+147,Gruta,2025-06-06,Recorrente
+148,Antares,2025-08-27,Novo
+149,Benedito Bentes,2025-06-05,Recorrente
+150,Jatiúca,2025-10-18,Recorrente
+151,Farol,2025-05-16,Recorrente
+152,Antares,2025-05-24,VIP
+153,Jatiúca,2025-04-16,Em Risco
+154,Jatiúca,2025-06-07,Recorrente
+155,Centro,2025-05-26,VIP
+156,Jatiúca,2025-01-02,Recorrente
+157,Benedito Bentes,2025-03-18,Recorrente
+158,Gruta,2025-05-12,VIP
+159,Antares,2025-03-31,Recorrente
+160,Jatiúca,2025-12-11,Recorrente
+161,Centro,2025-12-16,Novo
+162,Benedito Bentes,2025-09-20,Recorrente
+163,Ponta Verde,2025-12-17,Em Risco
+164,Gruta,2025-04-18,Em Risco
+165,Gruta,2025-03-15,VIP
+166,Antares,2025-02-08,VIP
+167,Gruta,2025-06-08,Recorrente
+168,Jatiúca,2025-03-12,Recorrente
+169,Centro,2025-11-08,Novo
+170,Gruta,2025-08-29,Recorrente
+171,Gruta,2025-10-25,Recorrente
+172,Ponta Verde,2025-02-05,Em Risco
+173,Ponta Verde,2025-03-25,Recorrente
+174,Farol,2025-09-20,Recorrente
+175,Benedito Bentes,2025-11-06,Recorrente
+176,Jatiúca,2025-06-21,Recorrente
+177,Gruta,2025-06-22,VIP
+178,Gruta,2025-12-28,Novo
+179,Centro,2025-02-16,Recorrente
+180,Farol,2025-05-21,VIP
+181,Benedito Bentes,2025-04-28,Recorrente
+182,Farol,2025-10-04,Recorrente
+183,Antares,2025-08-02,Recorrente
+184,Benedito Bentes,2025-08-08,VIP
+185,Gruta,2025-01-26,Novo
+186,Gruta,2025-01-09,VIP
+187,Benedito Bentes,2025-09-28,VIP
+188,Gruta,2025-01-10,Recorrente
+189,Jatiúca,2025-05-01,Em Risco
+190,Benedito Bentes,2025-05-05,VIP
+191,Farol,2025-06-19,VIP
+192,Benedito Bentes,2025-03-13,VIP
+193,Gruta,2025-06-01,Novo
+194,Jatiúca,2025-07-27,Novo
+195,Jatiúca,2025-02-18,Recorrente
+196,Antares,2025-06-03,Recorrente
+197,Farol,2025-12-13,Recorrente
+198,Ponta Verde,2025-10-20,Em Risco
+199,Ponta Verde,2025-03-09,VIP
+200,Benedito Bentes,2025-02-19,Recorrente
+201,Antares,2025-06-01,Em Risco
+202,Centro,2025-01-19,VIP
+203,Benedito Bentes,2025-04-10,Recorrente
+204,Antares,2025-03-01,Novo
+205,Farol,2025-06-16,Recorrente
+206,Farol,2025-07-21,VIP
+207,Farol,2025-12-11,Recorrente
+208,Farol,2025-05-26,Recorrente
+209,Farol,2025-06-13,Novo
+210,Antares,2025-08-30,VIP
+211,Antares,2025-03-10,VIP
+212,Jatiúca,2025-06-24,VIP
+213,Ponta Verde,2025-02-18,Em Risco
+214,Gruta,2025-04-18,VIP
+215,Farol,2025-08-14,Em Risco
+216,Centro,2025-06-10,Em Risco
+217,Gruta,2025-04-29,VIP
+218,Antares,2025-05-29,Recorrente
+219,Centro,2025-05-30,Novo
+220,Centro,2025-10-20,Recorrente
+221,Centro,2025-05-23,Recorrente
+222,Jatiúca,2025-06-09,Recorrente
+223,Antares,2025-01-11,Recorrente
+224,Centro,2025-05-18,Em Risco
+225,Farol,2025-03-19,Em Risco
+226,Benedito Bentes,2025-03-18,VIP
+227,Centro,2025-09-11,Recorrente
+228,Jatiúca,2025-09-15,Novo
+229,Gruta,2025-11-16,Novo
+230,Antares,2025-10-18,Recorrente
+231,Jatiúca,2025-09-20,Novo
+232,Centro,2025-03-26,Novo
+233,Antares,2025-05-26,Em Risco
+234,Benedito Bentes,2025-11-19,VIP
+235,Centro,2025-02-11,Recorrente
+236,Jatiúca,2025-05-05,Novo
+237,Ponta Verde,2025-06-16,Recorrente
+238,Farol,2025-08-29,Novo
+239,Gruta,2025-10-07,Em Risco
+240,Jatiúca,2025-07-07,Recorrente
+241,Antares,2025-10-29,Recorrente
+242,Centro,2025-01-19,Recorrente
+243,Farol,2025-03-09,Novo
+244,Centro,2025-08-06,Recorrente
+245,Antares,2025-04-12,VIP
+246,Centro,2025-02-11,Recorrente
+247,Ponta Verde,2025-10-15,Novo
+248,Farol,2025-06-16,Recorrente
+249,Farol,2025-04-19,Recorrente
+250,Antares,2025-02-05,Em Risco
+251,Gruta,2025-08-20,Recorrente
+252,Ponta Verde,2025-08-17,Recorrente
+253,Jatiúca,2025-12-19,Recorrente
+254,Centro,2025-06-13,Recorrente
+255,Benedito Bentes,2025-03-14,Recorrente
+256,Centro,2025-05-16,Recorrente
+257,Centro,2025-12-19,Recorrente
+258,Jatiúca,2025-03-11,Em Risco
+259,Centro,2025-07-15,Recorrente
+260,Ponta Verde,2025-09-26,Em Risco
+261,Ponta Verde,2025-02-18,Recorrente
+262,Farol,2025-11-12,Em Risco
+263,Antares,2025-05-10,VIP
+264,Gruta,2025-01-05,Recorrente
+265,Benedito Bentes,2025-01-27,Em Risco
+266,Centro,2025-06-09,Novo
+267,Centro,2025-05-29,Em Risco
+268,Jatiúca,2025-09-21,Recorrente
+269,Antares,2025-08-18,Novo
+270,Ponta Verde,2025-07-19,Recorrente
+271,Benedito Bentes,2025-02-19,Em Risco
+272,Farol,2025-03-08,Novo
+273,Ponta Verde,2025-10-27,Recorrente
+274,Antares,2025-02-27,VIP
+275,Gruta,2025-09-16,VIP
+276,Farol,2025-12-08,Recorrente
+277,Gruta,2025-11-22,Novo
+278,Jatiúca,2025-05-10,Novo
+279,Jatiúca,2025-08-03,Recorrente
+280,Centro,2025-06-21,Recorrente
+281,Gruta,2025-09-15,Em Risco
+282,Antares,2025-04-12,Novo
+283,Benedito Bentes,2025-07-28,Recorrente
+284,Farol,2025-10-18,Novo
+285,Ponta Verde,2025-12-20,Novo
+286,Antares,2025-10-13,Recorrente
+287,Antares,2025-04-26,Recorrente
+288,Jatiúca,2025-09-21,Recorrente
+289,Gruta,2025-05-30,Em Risco
+290,Centro,2025-10-27,Recorrente
+291,Centro,2025-02-05,Em Risco
+292,Farol,2025-11-29,Em Risco
+293,Jatiúca,2025-10-14,Recorrente
+294,Antares,2025-10-30,VIP
+295,Benedito Bentes,2025-11-07,Recorrente
+296,Jatiúca,2025-07-27,Novo
+297,Farol,2025-04-16,VIP
+298,Farol,2025-06-07,Novo
+299,Jatiúca,2025-05-01,Recorrente
+300,Farol,2025-02-24,VIP
+301,Jatiúca,2025-01-12,Novo
+302,Ponta Verde,2025-05-25,Novo
+303,Jatiúca,2025-05-16,Em Risco
+304,Gruta,2025-01-03,Recorrente
+305,Jatiúca,2025-05-24,Novo
+306,Farol,2025-01-30,Recorrente
+307,Gruta,2025-08-25,Recorrente
+308,Farol,2025-10-06,Recorrente
+309,Centro,2025-12-14,Em Risco
+310,Centro,2025-04-25,Recorrente
+311,Gruta,2025-04-14,Recorrente
+312,Ponta Verde,2025-04-28,VIP
+313,Centro,2025-01-05,Em Risco
+314,Jatiúca,2025-12-26,Novo
+315,Farol,2025-09-05,Novo
+316,Centro,2025-12-30,Novo
+317,Centro,2025-11-17,Recorrente
+318,Ponta Verde,2025-05-01,Recorrente
+319,Gruta,2025-10-13,Recorrente
+320,Gruta,2025-05-29,Em Risco
+321,Antares,2025-03-25,VIP
+322,Ponta Verde,2025-08-19,Novo
+323,Jatiúca,2025-10-15,Recorrente
+324,Gruta,2025-06-10,Recorrente
+325,Farol,2025-09-29,Recorrente
+326,Ponta Verde,2025-02-07,Recorrente
+327,Centro,2025-08-14,Em Risco
+328,Farol,2025-05-22,Recorrente
+329,Farol,2025-10-19,Recorrente
+330,Centro,2025-05-31,VIP
+331,Ponta Verde,2025-04-24,Recorrente
+332,Centro,2025-08-25,Novo
+333,Antares,2025-03-07,Recorrente
+334,Farol,2025-12-27,Novo
+335,Benedito Bentes,2025-12-07,Em Risco
+336,Benedito Bentes,2025-09-15,Novo
+337,Jatiúca,2025-09-06,Recorrente
+338,Gruta,2025-11-27,Recorrente
+339,Centro,2025-11-19,Em Risco
+340,Centro,2025-06-29,Novo
+341,Jatiúca,2025-07-09,Novo
+342,Jatiúca,2025-06-03,Novo
+343,Jatiúca,2025-07-15,Novo
+344,Farol,2025-11-07,Novo
+345,Antares,2025-09-19,Recorrente
+346,Centro,2025-05-23,Novo
+347,Farol,2025-12-08,Novo
+348,Jatiúca,2025-11-12,VIP
+349,Centro,2025-04-11,Recorrente
+350,Farol,2025-09-01,Recorrente
+351,Antares,2025-01-12,Recorrente
+352,Farol,2025-08-27,Em Risco
+353,Antares,2025-02-18,Novo
+354,Jatiúca,2025-02-11,Em Risco
+355,Antares,2025-06-15,VIP
+356,Centro,2025-03-23,Novo
+357,Jatiúca,2025-10-18,Em Risco
+358,Centro,2025-06-07,Recorrente
+359,Benedito Bentes,2025-08-04,Novo
+360,Ponta Verde,2025-06-07,VIP
+361,Antares,2025-05-14,VIP
+362,Ponta Verde,2025-03-08,Recorrente
+363,Ponta Verde,2025-12-02,Novo
+364,Antares,2025-01-07,Recorrente
+365,Jatiúca,2025-01-14,VIP
+366,Benedito Bentes,2025-03-14,Recorrente
+367,Centro,2025-06-12,Recorrente
+368,Farol,2025-03-07,Novo
+369,Centro,2025-12-13,Novo
+370,Farol,2025-05-10,Em Risco
+371,Centro,2025-07-25,Recorrente
+372,Antares,2025-10-03,Em Risco
+373,Benedito Bentes,2025-09-13,Recorrente
+374,Farol,2025-09-23,VIP
+375,Gruta,2025-01-25,Recorrente
+376,Jatiúca,2025-10-08,Recorrente
+377,Centro,2025-09-10,Novo
+378,Centro,2025-11-06,Recorrente
+379,Farol,2025-10-16,Recorrente
+380,Jatiúca,2025-06-13,Em Risco
+381,Jatiúca,2025-04-05,Recorrente
+382,Antares,2025-09-27,Novo
+383,Gruta,2025-11-17,Novo
+384,Antares,2025-04-20,Novo
+385,Antares,2025-12-02,Recorrente
+386,Antares,2025-11-06,VIP
+387,Antares,2025-08-26,Em Risco
+388,Antares,2025-01-25,Novo
+389,Benedito Bentes,2025-05-21,Recorrente
+390,Jatiúca,2025-04-27,Recorrente
+391,Antares,2025-01-25,Recorrente
+392,Jatiúca,2025-03-20,Recorrente
+393,Jatiúca,2025-03-09,Recorrente
+394,Ponta Verde,2025-06-22,Recorrente
+395,Benedito Bentes,2025-01-12,Novo
+396,Antares,2025-10-15,VIP
+397,Centro,2025-05-08,Novo
+398,Farol,2025-04-06,Recorrente
+399,Gruta,2025-04-02,Recorrente
+400,Centro,2025-05-21,Recorrente
+401,Benedito Bentes,2025-01-31,Em Risco
+402,Farol,2025-11-30,Em Risco
+403,Benedito Bentes,2025-01-20,VIP
+404,Jatiúca,2025-05-26,Recorrente
+405,Farol,2025-11-12,VIP
+406,Jatiúca,2025-06-09,Recorrente
+407,Centro,2025-12-15,Em Risco
+408,Centro,2025-02-12,Recorrente
+409,Farol,2025-09-11,Em Risco
+410,Farol,2025-05-10,Em Risco
+411,Antares,2025-03-01,VIP
+412,Benedito Bentes,2025-05-31,Recorrente
+413,Antares,2025-10-14,Novo
+414,Benedito Bentes,2025-01-05,Em Risco
+415,Antares,2025-09-23,Novo
+416,Jatiúca,2025-12-11,Em Risco
+417,Farol,2025-05-10,Recorrente
+418,Centro,2025-09-24,Recorrente
+419,Benedito Bentes,2025-06-27,Em Risco
+420,Benedito Bentes,2025-09-10,Recorrente
+421,Centro,2025-02-25,Recorrente
+422,Antares,2025-03-24,Recorrente
+423,Benedito Bentes,2025-04-09,Recorrente
+424,Gruta,2025-05-29,VIP
+425,Jatiúca,2025-11-25,Recorrente
+426,Farol,2025-06-05,Em Risco
+427,Centro,2025-07-09,Em Risco
+428,Farol,2025-09-20,Recorrente
+429,Gruta,2025-03-21,VIP
+430,Benedito Bentes,2025-09-09,Recorrente
+431,Benedito Bentes,2025-04-07,Recorrente
+432,Gruta,2025-09-17,Em Risco
+433,Centro,2025-09-17,Novo
+434,Jatiúca,2025-04-13,Recorrente
+435,Ponta Verde,2025-02-09,Recorrente
+436,Centro,2025-09-30,Recorrente
+437,Ponta Verde,2025-04-11,Recorrente
+438,Gruta,2025-12-25,VIP
+439,Antares,2025-11-04,Recorrente
+440,Ponta Verde,2025-08-09,Recorrente
+441,Jatiúca,2025-11-04,Novo
+442,Antares,2025-05-04,Recorrente
+443,Ponta Verde,2025-08-19,Novo
+444,Gruta,2025-06-27,Recorrente
+445,Antares,2025-03-04,Recorrente
+446,Gruta,2025-04-26,Novo
+447,Ponta Verde,2025-07-10,Recorrente
+448,Gruta,2025-03-03,Novo
+449,Jatiúca,2025-09-13,Em Risco
+450,Ponta Verde,2025-01-07,Em Risco
+451,Ponta Verde,2025-06-04,Recorrente
+452,Ponta Verde,2025-04-02,Em Risco
+453,Centro,2025-01-14,VIP
+454,Centro,2025-08-17,Recorrente
+455,Centro,2025-03-27,Novo
+456,Jatiúca,2025-05-13,VIP
+457,Antares,2025-07-02,VIP
+458,Gruta,2025-03-03,Recorrente
+459,Benedito Bentes,2025-08-07,VIP
+460,Ponta Verde,2025-09-03,Recorrente
+461,Gruta,2025-08-18,VIP
+462,Ponta Verde,2025-03-20,Em Risco
+463,Jatiúca,2025-05-29,Recorrente
+464,Ponta Verde,2025-05-18,VIP
+465,Centro,2025-11-10,Recorrente
+466,Benedito Bentes,2025-03-06,Recorrente
+467,Farol,2025-01-13,VIP
+468,Ponta Verde,2025-08-01,Novo
+469,Gruta,2025-08-30,Recorrente
+470,Centro,2025-08-01,Novo
+471,Farol,2025-06-30,Recorrente
+472,Benedito Bentes,2025-12-04,Recorrente
+473,Farol,2025-06-22,VIP
+474,Centro,2025-06-09,Novo
+475,Antares,2025-06-13,Recorrente
+476,Antares,2025-07-07,Recorrente
+477,Farol,2025-07-10,Em Risco
+478,Jatiúca,2025-11-04,Em Risco
+479,Gruta,2025-09-13,Em Risco
+480,Gruta,2025-07-02,VIP
+481,Farol,2025-04-27,VIP
+482,Ponta Verde,2025-10-09,Novo
+483,Ponta Verde,2025-07-15,Recorrente
+484,Gruta,2025-02-03,Recorrente
+485,Gruta,2025-02-21,VIP
+486,Antares,2025-04-22,Em Risco
+487,Jatiúca,2025-09-09,Novo
+488,Centro,2025-03-23,Em Risco
+489,Ponta Verde,2025-08-20,Recorrente
+490,Gruta,2025-08-15,Recorrente
+491,Antares,2025-08-21,Novo
+492,Benedito Bentes,2025-08-09,Novo
+493,Antares,2025-02-11,Recorrente
+494,Ponta Verde,2025-01-21,Recorrente
+495,Ponta Verde,2025-02-11,Novo
+496,Antares,2025-04-23,Recorrente
+497,Centro,2025-04-15,Em Risco
+498,Farol,2025-07-11,VIP
+499,Ponta Verde,2025-01-17,Em Risco
+500,Antares,2025-04-30,Recorrente
+501,Gruta,2025-05-09,Recorrente
+502,Antares,2025-05-10,VIP
+503,Jatiúca,2025-03-01,Recorrente
+504,Farol,2025-02-17,Novo
+505,Benedito Bentes,2025-01-29,Recorrente
+506,Centro,2025-04-07,Recorrente
+507,Benedito Bentes,2025-01-10,Recorrente
+508,Farol,2025-08-30,Recorrente
+509,Farol,2025-11-10,Recorrente
+510,Farol,2025-08-20,Novo
+511,Benedito Bentes,2025-10-04,Recorrente
+512,Gruta,2025-10-11,Recorrente
+513,Farol,2025-07-22,Recorrente
+514,Antares,2025-09-04,Novo
+515,Benedito Bentes,2025-10-17,Recorrente
+516,Farol,2025-09-21,Recorrente
+517,Antares,2025-08-02,Recorrente
+518,Gruta,2025-07-19,Recorrente
+519,Jatiúca,2025-03-20,Recorrente
+520,Gruta,2025-12-09,Em Risco
+521,Farol,2025-12-10,Recorrente
+522,Benedito Bentes,2025-06-22,Recorrente
+523,Ponta Verde,2025-03-10,Recorrente
+524,Farol,2025-03-28,Recorrente
+525,Ponta Verde,2025-04-11,Recorrente
+526,Antares,2025-01-08,Recorrente
+527,Jatiúca,2025-11-29,VIP
+528,Centro,2025-07-19,Recorrente
+529,Gruta,2025-03-28,Novo
+530,Jatiúca,2025-02-12,Recorrente
+531,Farol,2025-04-19,VIP
+532,Ponta Verde,2025-06-01,Novo
+533,Gruta,2025-01-17,Em Risco
+534,Ponta Verde,2025-05-13,Recorrente
+535,Benedito Bentes,2025-05-28,Em Risco
+536,Ponta Verde,2025-10-04,Em Risco
+537,Benedito Bentes,2025-08-20,Recorrente
+538,Antares,2025-11-10,Novo
+539,Gruta,2025-08-16,Novo
+540,Gruta,2025-05-19,Novo
+541,Centro,2025-07-30,VIP
+542,Farol,2025-01-28,Recorrente
+543,Benedito Bentes,2025-02-20,Recorrente
+544,Centro,2025-09-18,Recorrente
+545,Ponta Verde,2025-09-18,Em Risco
+546,Ponta Verde,2025-12-16,Novo
+547,Centro,2025-12-18,Novo
+548,Gruta,2025-01-08,Novo
+549,Ponta Verde,2025-11-16,Em Risco
+550,Antares,2025-05-18,Recorrente
+551,Antares,2025-02-07,Recorrente
+552,Centro,2025-04-21,Novo
+553,Benedito Bentes,2025-08-08,Recorrente
+554,Benedito Bentes,2025-12-03,Novo
+555,Centro,2025-08-11,Em Risco
+556,Benedito Bentes,2025-05-16,VIP
+557,Gruta,2025-09-13,Recorrente
+558,Gruta,2025-12-26,Em Risco
+559,Benedito Bentes,2025-11-25,Novo
+560,Antares,2025-02-18,VIP
+561,Benedito Bentes,2025-10-19,Em Risco
+562,Gruta,2025-11-20,Recorrente
+563,Jatiúca,2025-03-19,VIP
+564,Farol,2025-04-15,Recorrente
+565,Ponta Verde,2025-06-18,Recorrente
+566,Jatiúca,2025-08-05,Novo
+567,Benedito Bentes,2025-04-29,Recorrente
+568,Antares,2025-07-09,VIP
+569,Centro,2025-09-12,Em Risco
+570,Benedito Bentes,2025-09-23,Recorrente
+571,Antares,2025-05-29,Em Risco
+572,Farol,2025-06-13,VIP
+573,Benedito Bentes,2025-05-20,Novo
+574,Gruta,2025-12-13,Recorrente
+575,Centro,2025-09-15,Novo
+576,Antares,2025-09-26,Recorrente
+577,Antares,2025-06-30,Em Risco
+578,Antares,2025-06-09,Novo
+579,Farol,2025-12-17,VIP
+580,Benedito Bentes,2025-10-15,Recorrente
+581,Farol,2025-10-15,Recorrente
+582,Ponta Verde,2025-08-14,Recorrente
+583,Ponta Verde,2025-01-11,Recorrente
+584,Benedito Bentes,2025-01-10,Novo
+585,Gruta,2025-09-28,Novo
+586,Farol,2025-09-30,Novo
+587,Centro,2025-07-02,Recorrente
+588,Antares,2025-06-02,Novo
+589,Antares,2025-11-11,Em Risco
+590,Benedito Bentes,2025-11-30,Recorrente
+591,Gruta,2025-05-04,Recorrente
+592,Ponta Verde,2025-04-24,Recorrente
+593,Ponta Verde,2025-10-05,Recorrente
+594,Antares,2025-08-01,Em Risco
+595,Benedito Bentes,2025-06-21,Novo
+596,Farol,2025-10-15,Recorrente
+597,Ponta Verde,2025-06-23,VIP
+598,Farol,2025-04-23,Novo
+599,Gruta,2025-05-02,Novo
+600,Ponta Verde,2025-02-01,Recorrente
+601,Ponta Verde,2025-08-10,Novo
+602,Jatiúca,2025-04-29,Recorrente
+603,Ponta Verde,2025-02-08,Novo
+604,Centro,2025-09-25,Em Risco
+605,Benedito Bentes,2025-08-21,VIP
+606,Benedito Bentes,2025-01-18,Recorrente
+607,Farol,2025-05-29,Recorrente
+608,Gruta,2025-05-29,Em Risco
+609,Ponta Verde,2025-05-06,Novo
+610,Centro,2025-10-29,Em Risco
+611,Farol,2025-12-26,VIP
+612,Jatiúca,2025-08-26,VIP
+613,Farol,2025-05-15,Recorrente
+614,Farol,2025-05-31,Novo
+615,Ponta Verde,2025-08-24,Recorrente
+616,Jatiúca,2025-08-12,VIP
+617,Farol,2025-07-22,Novo
+618,Centro,2025-09-13,VIP
+619,Centro,2025-03-27,Novo
+620,Benedito Bentes,2025-05-30,Novo
+621,Jatiúca,2025-08-23,Novo
+622,Jatiúca,2025-12-11,Novo
+623,Benedito Bentes,2025-01-22,Recorrente
+624,Farol,2025-12-14,Novo
+625,Jatiúca,2025-10-12,Em Risco
+626,Centro,2025-09-26,Recorrente
+627,Centro,2025-09-15,Novo
+628,Ponta Verde,2025-01-29,Recorrente
+629,Jatiúca,2025-08-01,Em Risco
+630,Farol,2025-10-10,VIP
+631,Benedito Bentes,2025-02-19,Novo
+632,Benedito Bentes,2025-04-05,Em Risco
+633,Farol,2025-03-29,VIP
+634,Gruta,2025-02-13,Novo
+635,Antares,2025-10-05,Novo
+636,Ponta Verde,2025-06-20,Recorrente
+637,Benedito Bentes,2025-07-08,Novo
+638,Jatiúca,2025-12-19,VIP
+639,Ponta Verde,2025-07-03,Recorrente
+640,Jatiúca,2025-01-03,Em Risco
+641,Gruta,2025-07-10,Recorrente
+642,Centro,2025-04-28,Novo
+643,Ponta Verde,2025-01-19,Novo
+644,Benedito Bentes,2025-01-23,Recorrente
+645,Ponta Verde,2025-01-30,VIP
+646,Ponta Verde,2025-10-22,VIP
+647,Ponta Verde,2025-04-18,Recorrente
+648,Antares,2025-10-08,Novo
+649,Ponta Verde,2025-05-08,Novo
+650,Jatiúca,2025-08-17,Recorrente
+651,Centro,2025-04-21,Novo
+652,Gruta,2025-05-16,Recorrente
+653,Farol,2025-12-28,Recorrente
+654,Ponta Verde,2025-07-05,Em Risco
+655,Benedito Bentes,2025-05-24,Recorrente
+656,Ponta Verde,2025-03-13,Novo
+657,Benedito Bentes,2025-05-09,Recorrente
+658,Jatiúca,2025-12-30,Recorrente
+659,Benedito Bentes,2025-09-18,Recorrente
+660,Farol,2025-01-03,Em Risco
+661,Centro,2025-04-14,VIP
+662,Benedito Bentes,2025-08-12,Novo
+663,Benedito Bentes,2025-11-16,Novo
+664,Centro,2025-12-28,Recorrente
+665,Farol,2025-12-20,VIP
+666,Ponta Verde,2025-01-10,Novo
+667,Benedito Bentes,2025-10-29,Recorrente
+668,Centro,2025-08-19,Recorrente
+669,Jatiúca,2025-08-07,Novo
+670,Centro,2025-03-07,Recorrente
+671,Jatiúca,2025-04-22,Em Risco
+672,Farol,2025-01-13,Novo
+673,Ponta Verde,2025-03-27,Recorrente
+674,Centro,2025-08-22,Recorrente
+675,Gruta,2025-03-31,Em Risco
+676,Gruta,2025-11-10,Em Risco
+677,Antares,2025-02-23,Recorrente
+678,Benedito Bentes,2025-01-12,VIP
+679,Farol,2025-07-28,Recorrente
+680,Centro,2025-01-14,Recorrente
+681,Gruta,2025-05-01,Recorrente
+682,Benedito Bentes,2025-01-20,Novo
+683,Gruta,2025-03-16,Recorrente
+684,Centro,2025-08-31,Recorrente
+685,Jatiúca,2025-08-11,Novo
+686,Centro,2025-03-11,Em Risco
+687,Antares,2025-11-08,Novo
+688,Centro,2025-07-30,Novo
+689,Centro,2025-04-11,Recorrente
+690,Antares,2025-07-05,VIP
+691,Farol,2025-05-12,Novo
+692,Centro,2025-04-21,Recorrente
+693,Antares,2025-05-12,Em Risco
+694,Benedito Bentes,2025-01-20,Recorrente
+695,Jatiúca,2025-01-24,Recorrente
+696,Jatiúca,2025-08-15,VIP
+697,Centro,2025-06-03,Novo
+698,Farol,2025-10-20,Recorrente
+699,Farol,2025-08-18,Recorrente
+700,Benedito Bentes,2025-11-06,Recorrente
+701,Centro,2025-12-25,Recorrente
+702,Jatiúca,2025-07-21,Novo
+703,Farol,2025-02-07,Recorrente
+704,Centro,2025-09-17,Novo
+705,Gruta,2025-07-07,VIP
+706,Farol,2025-02-26,Recorrente
+707,Antares,2025-01-20,Recorrente
+708,Gruta,2025-09-30,Em Risco
+709,Farol,2025-04-29,Recorrente
+710,Jatiúca,2025-03-12,Novo
+711,Ponta Verde,2025-01-04,Em Risco
+712,Gruta,2025-08-09,Novo
+713,Benedito Bentes,2025-01-14,Novo
+714,Benedito Bentes,2025-01-03,VIP
+715,Jatiúca,2025-08-04,Recorrente
+716,Farol,2025-08-17,Recorrente
+717,Centro,2025-12-02,Novo
+718,Farol,2025-07-05,Recorrente
+719,Jatiúca,2025-02-24,Recorrente
+720,Benedito Bentes,2025-09-11,Em Risco
+721,Farol,2025-01-24,Novo
+722,Benedito Bentes,2025-06-11,Em Risco
+723,Gruta,2025-06-07,Recorrente
+724,Centro,2025-03-23,VIP
+725,Gruta,2025-06-08,VIP
+726,Benedito Bentes,2025-07-07,Recorrente
+727,Benedito Bentes,2025-03-01,Recorrente
+728,Ponta Verde,2025-11-01,Novo
+729,Ponta Verde,2025-11-15,Novo
+730,Gruta,2025-07-30,Em Risco
+731,Antares,2025-06-01,VIP
+732,Gruta,2025-04-19,Recorrente
+733,Ponta Verde,2025-03-17,Novo
+734,Benedito Bentes,2025-01-30,Recorrente
+735,Jatiúca,2025-11-10,Recorrente
+736,Gruta,2025-04-27,Recorrente
+737,Benedito Bentes,2025-12-22,VIP
+738,Jatiúca,2025-07-11,Em Risco
+739,Jatiúca,2025-01-19,Novo
+740,Ponta Verde,2025-06-22,Recorrente
+741,Gruta,2025-08-16,Recorrente
+742,Farol,2025-12-16,Recorrente
+743,Centro,2025-07-02,Novo
+744,Ponta Verde,2025-04-23,Novo
+745,Ponta Verde,2025-07-02,Em Risco
+746,Farol,2025-05-26,Recorrente
+747,Centro,2025-11-15,Recorrente
+748,Benedito Bentes,2025-04-26,Em Risco
+749,Antares,2025-04-23,VIP
+750,Gruta,2025-09-08,Novo
+751,Antares,2025-09-08,Recorrente
+752,Benedito Bentes,2025-10-30,Recorrente
+753,Ponta Verde,2025-11-09,VIP
+754,Centro,2025-04-28,VIP
+755,Ponta Verde,2025-10-28,Recorrente
+756,Jatiúca,2025-06-10,Recorrente
+757,Ponta Verde,2025-07-17,VIP
+758,Ponta Verde,2025-09-17,Novo
+759,Benedito Bentes,2025-05-28,Novo
+760,Benedito Bentes,2025-08-28,Recorrente
+761,Benedito Bentes,2025-02-16,Novo
+762,Antares,2025-07-17,Novo
+763,Jatiúca,2025-02-16,VIP
+764,Benedito Bentes,2025-03-19,Em Risco
+765,Centro,2025-05-04,Recorrente
+766,Antares,2025-03-16,Recorrente
+767,Farol,2025-12-25,Recorrente
+768,Centro,2025-05-17,Recorrente
+769,Gruta,2025-03-31,Novo
+770,Gruta,2025-11-21,Em Risco
+771,Centro,2025-03-02,Novo
+772,Benedito Bentes,2025-05-18,Recorrente
+773,Farol,2025-02-19,Novo
+774,Farol,2025-09-16,Em Risco
+775,Antares,2025-04-17,VIP
+776,Farol,2025-04-23,Em Risco
+777,Gruta,2025-12-16,VIP
+778,Jatiúca,2025-09-11,Recorrente
+779,Benedito Bentes,2025-04-28,Novo
+780,Farol,2025-07-17,Recorrente
+781,Antares,2025-12-03,Recorrente
+782,Gruta,2025-12-31,Recorrente
+783,Jatiúca,2025-02-20,Novo
+784,Ponta Verde,2025-09-02,Novo
+785,Ponta Verde,2025-02-04,Recorrente
+786,Jatiúca,2025-10-29,Recorrente
+787,Gruta,2025-03-10,VIP
+788,Antares,2025-12-15,Novo
+789,Jatiúca,2025-11-16,Recorrente
+790,Benedito Bentes,2025-02-18,Novo
+791,Benedito Bentes,2025-03-15,Novo
+792,Ponta Verde,2025-07-11,Recorrente
+793,Farol,2025-09-18,Novo
+794,Antares,2025-12-22,Novo
+795,Ponta Verde,2025-03-11,Recorrente
+796,Farol,2025-03-31,Recorrente
+797,Farol,2025-09-17,Novo
+798,Benedito Bentes,2025-05-06,Novo
+799,Gruta,2025-08-19,Novo
+800,Centro,2025-10-22,Novo
+801,Gruta,2025-05-09,Recorrente
+802,Centro,2025-10-07,Recorrente
+803,Jatiúca,2025-11-09,Recorrente
+804,Benedito Bentes,2025-04-10,Recorrente
+805,Farol,2025-11-22,Recorrente
+806,Antares,2025-10-24,Em Risco
+807,Centro,2025-07-01,VIP
+808,Gruta,2025-06-23,VIP
+809,Farol,2025-11-12,Recorrente
+810,Centro,2025-12-30,Recorrente
+811,Centro,2025-07-07,Recorrente
+812,Centro,2025-02-26,Novo
+813,Antares,2025-01-31,Novo
+814,Benedito Bentes,2025-03-25,Recorrente
+815,Antares,2025-06-01,Em Risco
+816,Ponta Verde,2025-02-05,Recorrente
+817,Farol,2025-08-01,VIP
+818,Benedito Bentes,2025-12-30,Recorrente
+819,Benedito Bentes,2025-04-16,Recorrente
+820,Benedito Bentes,2025-12-08,Novo
+821,Gruta,2025-08-08,Novo
+822,Benedito Bentes,2025-06-12,VIP
+823,Antares,2025-08-08,Recorrente
+824,Benedito Bentes,2025-09-27,Recorrente
+825,Jatiúca,2025-04-30,VIP
+826,Farol,2025-12-02,Novo
+827,Benedito Bentes,2025-07-01,Em Risco
+828,Farol,2025-04-16,Recorrente
+829,Jatiúca,2025-08-05,Recorrente
+830,Jatiúca,2025-07-24,Recorrente
+831,Farol,2025-03-11,Novo
+832,Centro,2025-02-13,Novo
+833,Ponta Verde,2025-11-25,Recorrente
+834,Gruta,2025-10-28,Em Risco
+835,Centro,2025-08-16,VIP
+836,Centro,2025-07-03,Novo
+837,Antares,2025-04-17,Recorrente
+838,Gruta,2025-03-25,Novo
+839,Gruta,2025-12-04,Novo
+840,Centro,2025-09-07,Recorrente
+841,Benedito Bentes,2025-12-29,Recorrente
+842,Antares,2025-01-21,Novo
+843,Antares,2025-07-15,Novo
+844,Jatiúca,2025-06-27,Em Risco
+845,Gruta,2025-01-07,Novo
+846,Centro,2025-03-11,Recorrente
+847,Jatiúca,2025-05-07,Recorrente
+848,Farol,2025-06-09,Novo
+849,Ponta Verde,2025-09-05,Novo
+850,Antares,2025-07-22,Recorrente
+851,Farol,2025-05-28,VIP
+852,Farol,2025-05-23,Recorrente
+853,Benedito Bentes,2025-07-18,Recorrente
+854,Ponta Verde,2025-06-03,Em Risco
+855,Farol,2025-05-22,VIP
+856,Farol,2025-11-09,Recorrente
+857,Ponta Verde,2025-06-14,Recorrente
+858,Ponta Verde,2025-11-10,Recorrente
+859,Farol,2025-01-21,Recorrente
+860,Ponta Verde,2025-03-23,Recorrente
+861,Farol,2025-03-10,Recorrente
+862,Farol,2025-05-11,Novo
+863,Benedito Bentes,2025-03-28,Recorrente
+864,Centro,2025-08-06,Recorrente
+865,Farol,2025-11-01,Novo
+866,Jatiúca,2025-12-11,Novo
+867,Antares,2025-12-07,Recorrente
+868,Gruta,2025-06-10,Recorrente
+869,Centro,2025-06-27,Recorrente
+870,Centro,2025-04-27,Recorrente
+871,Centro,2025-07-15,Recorrente
+872,Benedito Bentes,2025-11-23,Novo
+873,Farol,2025-03-27,Recorrente
+874,Benedito Bentes,2025-10-16,VIP
+875,Farol,2025-03-22,VIP
+876,Benedito Bentes,2025-06-01,Recorrente
+877,Benedito Bentes,2025-03-02,Recorrente
+878,Antares,2025-03-02,Novo
+879,Jatiúca,2025-12-20,Recorrente
+880,Benedito Bentes,2025-01-28,Novo
+881,Antares,2025-02-12,Em Risco
+882,Ponta Verde,2025-06-18,Novo
+883,Jatiúca,2025-03-27,Novo
+884,Benedito Bentes,2025-06-26,Em Risco
+885,Gruta,2025-01-17,Em Risco
+886,Centro,2025-04-08,VIP
+887,Ponta Verde,2025-07-17,Novo
+888,Ponta Verde,2025-04-08,Novo
+889,Antares,2025-03-06,Recorrente
+890,Ponta Verde,2025-11-26,Novo
+891,Jatiúca,2025-12-07,Novo
+892,Benedito Bentes,2025-01-05,Recorrente
+893,Benedito Bentes,2025-01-02,Em Risco
+894,Gruta,2025-01-22,Recorrente
+895,Centro,2025-04-22,Recorrente
+896,Antares,2025-02-26,Recorrente
+897,Centro,2025-03-07,Recorrente
+898,Ponta Verde,2025-11-26,Recorrente
+899,Gruta,2025-04-08,Novo
+900,Centro,2025-05-24,Novo
+901,Jatiúca,2025-05-05,VIP
+902,Benedito Bentes,2025-06-16,Novo
+903,Ponta Verde,2025-03-27,Em Risco
+904,Gruta,2025-03-17,Novo
+905,Centro,2025-12-10,Recorrente
+906,Antares,2025-10-21,Recorrente
+907,Jatiúca,2025-02-28,Novo
+908,Jatiúca,2025-05-18,Novo
+909,Centro,2025-04-09,Recorrente
+910,Benedito Bentes,2025-07-11,VIP
+911,Centro,2025-08-31,VIP
+912,Ponta Verde,2025-11-15,Recorrente
+913,Centro,2025-02-18,VIP
+914,Jatiúca,2025-02-01,Recorrente
+915,Gruta,2025-10-04,VIP
+916,Centro,2025-01-20,Recorrente
+917,Benedito Bentes,2025-06-03,Recorrente
+918,Gruta,2025-03-09,VIP
+919,Antares,2025-08-02,Recorrente
+920,Farol,2025-05-23,VIP
+921,Centro,2025-08-20,Recorrente
+922,Benedito Bentes,2025-08-01,Novo
+923,Gruta,2025-03-20,Novo
+924,Benedito Bentes,2025-08-02,Recorrente
+925,Antares,2025-04-26,Recorrente
+926,Jatiúca,2025-04-02,VIP
+927,Benedito Bentes,2025-09-27,Novo
+928,Gruta,2025-06-17,VIP
+929,Benedito Bentes,2025-02-27,Em Risco
+930,Benedito Bentes,2025-10-11,Novo
+931,Benedito Bentes,2025-01-26,Em Risco
+932,Ponta Verde,2025-03-07,Em Risco
+933,Ponta Verde,2025-09-05,VIP
+934,Jatiúca,2025-09-11,VIP
+935,Centro,2025-02-13,Em Risco
+936,Benedito Bentes,2025-04-07,Recorrente
+937,Antares,2025-02-11,Recorrente
+938,Centro,2025-08-15,VIP
+939,Antares,2025-09-19,Recorrente
+940,Centro,2025-06-16,Recorrente
+941,Jatiúca,2025-10-06,Recorrente
+942,Benedito Bentes,2025-03-30,VIP
+943,Benedito Bentes,2025-06-27,Novo
+944,Farol,2025-07-16,Em Risco
+945,Antares,2025-11-03,Recorrente
+946,Centro,2025-09-24,Novo
+947,Centro,2025-09-25,Recorrente
+948,Ponta Verde,2025-03-15,Novo
+949,Farol,2025-01-08,Recorrente
+950,Gruta,2025-10-24,Em Risco
+951,Gruta,2025-06-13,VIP
+952,Ponta Verde,2025-03-26,Novo
+953,Ponta Verde,2025-03-13,Novo
+954,Ponta Verde,2025-02-24,VIP
+955,Antares,2025-02-16,Em Risco
+956,Antares,2025-08-26,Recorrente
+957,Jatiúca,2025-04-14,Recorrente
+958,Jatiúca,2025-07-29,Recorrente
+959,Ponta Verde,2025-02-11,Em Risco
+960,Farol,2025-11-12,Recorrente
+961,Centro,2025-09-25,Recorrente
+962,Antares,2025-09-20,Recorrente
+963,Farol,2025-12-02,Em Risco
+964,Benedito Bentes,2025-12-31,Novo
+965,Antares,2025-09-16,Recorrente
+966,Antares,2025-10-10,Recorrente
+967,Jatiúca,2025-04-24,Novo
+968,Centro,2025-12-29,Novo
+969,Centro,2025-02-09,VIP
+970,Gruta,2025-08-08,Em Risco
+971,Gruta,2025-05-09,VIP
+972,Gruta,2025-01-08,Em Risco
+973,Gruta,2025-04-11,Recorrente
+974,Benedito Bentes,2025-06-25,VIP
+975,Benedito Bentes,2025-04-17,Recorrente
+976,Antares,2025-04-11,Recorrente
+977,Ponta Verde,2025-09-17,Em Risco
+978,Jatiúca,2025-09-03,Novo
+979,Jatiúca,2025-10-02,Recorrente
+980,Gruta,2025-02-01,Recorrente
+981,Antares,2025-05-17,Novo
+982,Farol,2025-01-12,Novo
+983,Ponta Verde,2025-10-29,VIP
+984,Antares,2025-01-16,Em Risco
+985,Ponta Verde,2025-05-09,Recorrente
+986,Ponta Verde,2025-03-04,Novo
+987,Ponta Verde,2025-04-19,Novo
+988,Antares,2025-01-21,Em Risco
+989,Gruta,2025-06-07,Recorrente
+990,Jatiúca,2025-09-26,Recorrente
+991,Jatiúca,2025-06-11,Recorrente
+992,Gruta,2025-09-17,Recorrente
+993,Ponta Verde,2025-04-12,Recorrente
+994,Farol,2025-08-11,Em Risco
+995,Centro,2025-02-28,Recorrente
+996,Antares,2025-09-04,Recorrente
+997,Centro,2025-05-08,Recorrente
+998,Gruta,2025-10-10,VIP
+999,Farol,2025-11-21,Recorrente
+1000,Antares,2025-01-25,Novo
+1001,Gruta,2025-05-11,Recorrente
+1002,Ponta Verde,2025-12-19,Recorrente
+1003,Jatiúca,2025-07-15,VIP
+1004,Centro,2025-10-08,Recorrente
+1005,Benedito Bentes,2025-06-03,Em Risco
+1006,Benedito Bentes,2025-05-13,Novo
+1007,Farol,2025-08-15,VIP
+1008,Ponta Verde,2025-07-08,Recorrente
+1009,Centro,2025-09-22,VIP
+1010,Ponta Verde,2025-05-14,Recorrente
+1011,Centro,2025-07-30,Recorrente
+1012,Farol,2025-03-01,VIP
+1013,Farol,2025-12-30,Novo
+1014,Benedito Bentes,2025-12-30,Novo
+1015,Ponta Verde,2025-08-01,Recorrente
+1016,Antares,2025-08-04,Recorrente
+1017,Benedito Bentes,2025-08-14,Recorrente
+1018,Ponta Verde,2025-05-11,Recorrente
+1019,Benedito Bentes,2025-03-17,Recorrente
+1020,Antares,2025-10-13,VIP
+1021,Jatiúca,2025-10-04,Recorrente
+1022,Jatiúca,2025-06-05,VIP
+1023,Jatiúca,2025-09-05,Em Risco
+1024,Jatiúca,2025-08-06,Recorrente
+1025,Gruta,2025-07-09,Novo
+1026,Centro,2025-06-12,Novo
+1027,Gruta,2025-06-29,Recorrente
+1028,Gruta,2025-02-03,Em Risco
+1029,Gruta,2025-02-10,Recorrente
+1030,Jatiúca,2025-11-03,Recorrente
+1031,Antares,2025-12-04,Recorrente
+1032,Farol,2025-11-10,Recorrente
+1033,Farol,2025-03-16,Recorrente
+1034,Centro,2025-10-06,Novo
+1035,Jatiúca,2025-06-25,Em Risco
+1036,Jatiúca,2025-05-30,Recorrente
+1037,Jatiúca,2025-09-30,Novo
+1038,Benedito Bentes,2025-11-21,Em Risco
+1039,Ponta Verde,2025-04-18,Novo
+1040,Benedito Bentes,2025-05-19,Em Risco
+1041,Ponta Verde,2025-12-16,Em Risco
+1042,Jatiúca,2025-09-28,VIP
+1043,Jatiúca,2025-12-13,VIP
+1044,Benedito Bentes,2025-10-16,Recorrente
+1045,Benedito Bentes,2025-07-31,Em Risco
+1046,Ponta Verde,2025-09-29,Recorrente
+1047,Farol,2025-03-07,VIP
+1048,Ponta Verde,2025-09-05,Em Risco
+1049,Benedito Bentes,2025-06-05,Em Risco
+1050,Antares,2025-02-16,VIP
+1051,Benedito Bentes,2025-07-20,Recorrente
+1052,Antares,2025-05-28,Em Risco
+1053,Centro,2025-05-04,Recorrente
+1054,Benedito Bentes,2025-01-01,Em Risco
+1055,Centro,2025-09-04,Recorrente
+1056,Farol,2025-12-09,Recorrente
+1057,Ponta Verde,2025-05-08,Recorrente
+1058,Antares,2025-07-10,Recorrente
+1059,Ponta Verde,2025-03-08,VIP
+1060,Centro,2025-01-04,Recorrente
+1061,Antares,2025-10-30,Recorrente
+1062,Ponta Verde,2025-10-21,Recorrente
+1063,Benedito Bentes,2025-05-23,VIP
+1064,Jatiúca,2025-07-10,Recorrente
+1065,Centro,2025-01-21,Novo
+1066,Ponta Verde,2025-08-15,Novo
+1067,Centro,2025-11-09,Novo
+1068,Gruta,2025-04-27,Recorrente
+1069,Centro,2025-10-29,Novo
+1070,Antares,2025-05-22,Novo
+1071,Gruta,2025-02-08,Em Risco
+1072,Antares,2025-12-21,Em Risco
+1073,Jatiúca,2025-09-09,Recorrente
+1074,Gruta,2025-11-29,Em Risco
+1075,Benedito Bentes,2025-07-26,Novo
+1076,Centro,2025-07-29,Recorrente
+1077,Ponta Verde,2025-04-25,Recorrente
+1078,Farol,2025-08-13,Recorrente
+1079,Centro,2025-05-14,Recorrente
+1080,Centro,2025-09-08,Recorrente
+1081,Jatiúca,2025-08-07,Recorrente
+1082,Benedito Bentes,2025-04-01,VIP
+1083,Farol,2025-12-20,Novo
+1084,Gruta,2025-02-15,Novo
+1085,Gruta,2025-02-07,Novo
+1086,Gruta,2025-05-22,Recorrente
+1087,Antares,2025-04-10,Recorrente
+1088,Antares,2025-11-24,Novo
+1089,Ponta Verde,2025-07-09,Em Risco
+1090,Farol,2025-02-04,Recorrente
+1091,Gruta,2025-05-27,Novo
+1092,Antares,2025-01-30,Recorrente
+1093,Ponta Verde,2025-11-30,Novo
+1094,Benedito Bentes,2025-03-25,Recorrente
+1095,Ponta Verde,2025-10-08,Recorrente
+1096,Antares,2025-12-10,Novo
+1097,Jatiúca,2025-09-27,Novo
+1098,Jatiúca,2025-06-03,Recorrente
+1099,Gruta,2025-04-12,Novo
+1100,Jatiúca,2025-08-03,Novo
+1101,Gruta,2025-05-30,Recorrente
+1102,Gruta,2025-03-24,Recorrente
+1103,Antares,2025-04-20,Recorrente
+1104,Jatiúca,2025-10-02,Recorrente
+1105,Gruta,2025-07-20,Recorrente
+1106,Farol,2025-10-11,Novo
+1107,Benedito Bentes,2025-06-22,Novo
+1108,Ponta Verde,2025-11-23,Em Risco
+1109,Ponta Verde,2025-07-25,Recorrente
+1110,Antares,2025-03-04,Em Risco
+1111,Jatiúca,2025-03-14,Recorrente
+1112,Jatiúca,2025-09-08,Recorrente
+1113,Gruta,2025-05-04,Recorrente
+1114,Centro,2025-05-01,Recorrente
+1115,Gruta,2025-10-02,Recorrente
+1116,Benedito Bentes,2025-04-30,Recorrente
+1117,Farol,2025-11-13,Novo
+1118,Ponta Verde,2025-06-13,Recorrente
+1119,Gruta,2025-10-13,VIP
+1120,Centro,2025-09-22,Em Risco
+1121,Centro,2025-11-16,Recorrente
+1122,Gruta,2025-06-10,Recorrente
+1123,Antares,2025-11-04,Novo
+1124,Ponta Verde,2025-03-30,Recorrente
+1125,Antares,2025-05-22,Recorrente
+1126,Farol,2025-07-22,Em Risco
+1127,Centro,2025-11-05,Recorrente
+1128,Centro,2025-08-15,Recorrente
+1129,Benedito Bentes,2025-11-30,Recorrente
+1130,Farol,2025-08-10,VIP
+1131,Centro,2025-02-10,Recorrente
+1132,Farol,2025-07-15,Recorrente
+1133,Ponta Verde,2025-03-09,Em Risco
+1134,Jatiúca,2025-09-21,Novo
+1135,Centro,2025-01-02,Em Risco
+1136,Benedito Bentes,2025-12-27,Novo
+1137,Ponta Verde,2025-05-05,VIP
+1138,Gruta,2025-04-20,Recorrente
+1139,Farol,2025-03-27,Recorrente
+1140,Gruta,2025-04-30,Em Risco
+1141,Antares,2025-05-07,Novo
+1142,Ponta Verde,2025-09-12,Novo
+1143,Gruta,2025-07-02,Recorrente
+1144,Centro,2025-01-16,Recorrente
+1145,Farol,2025-03-03,Recorrente
+1146,Jatiúca,2025-06-07,Novo
+1147,Ponta Verde,2025-09-25,Novo
+1148,Centro,2025-02-04,Novo
+1149,Benedito Bentes,2025-09-24,Novo
+1150,Antares,2025-03-05,Recorrente
+1151,Farol,2025-02-19,VIP
+1152,Ponta Verde,2025-09-12,Em Risco
+1153,Ponta Verde,2025-05-29,VIP
+1154,Jatiúca,2025-11-21,Novo
+1155,Jatiúca,2025-10-31,Recorrente
+1156,Benedito Bentes,2025-10-03,Novo
+1157,Antares,2025-12-23,Recorrente
+1158,Benedito Bentes,2025-06-21,Recorrente
+1159,Centro,2025-07-20,Novo
+1160,Centro,2025-11-20,Novo
+1161,Benedito Bentes,2025-02-04,Em Risco
+1162,Antares,2025-08-04,Recorrente
+1163,Benedito Bentes,2025-03-06,Recorrente
+1164,Antares,2025-01-08,Novo
+1165,Antares,2025-10-28,Novo
+1166,Gruta,2025-12-09,Em Risco
+1167,Farol,2025-11-28,Novo
+1168,Antares,2025-03-17,Recorrente
+1169,Jatiúca,2025-06-23,Novo
+1170,Antares,2025-02-16,Recorrente
+1171,Antares,2025-01-15,Novo
+1172,Antares,2025-12-27,VIP
+1173,Gruta,2025-05-27,VIP
+1174,Gruta,2025-01-26,VIP
+1175,Centro,2025-11-04,Recorrente
+1176,Gruta,2025-04-03,VIP
+1177,Jatiúca,2025-08-20,Recorrente
+1178,Jatiúca,2025-01-21,Recorrente
+1179,Gruta,2025-11-03,Recorrente
+1180,Benedito Bentes,2025-02-07,Novo
+1181,Farol,2025-10-03,Novo
+1182,Gruta,2025-06-06,VIP
+1183,Antares,2025-06-28,Novo
+1184,Ponta Verde,2025-05-12,Recorrente
+1185,Farol,2025-11-07,Recorrente
+1186,Farol,2025-12-14,Em Risco
+1187,Jatiúca,2025-01-28,Em Risco
+1188,Farol,2025-09-17,Em Risco
+1189,Gruta,2025-03-17,Recorrente
+1190,Antares,2025-03-08,Novo
+1191,Antares,2025-12-08,Recorrente
+1192,Centro,2025-07-13,Novo
+1193,Antares,2025-06-11,Novo
+1194,Antares,2025-12-13,Recorrente
+1195,Jatiúca,2025-12-27,Recorrente
+1196,Antares,2025-09-14,Em Risco
+1197,Centro,2025-03-13,Novo
+1198,Ponta Verde,2025-03-28,Recorrente
+1199,Gruta,2025-09-19,Novo
+1200,Jatiúca,2025-08-02,Em Risco
+1201,Ponta Verde,2025-06-02,VIP
+1202,Jatiúca,2025-07-29,VIP
+1203,Benedito Bentes,2025-03-02,Em Risco
+1204,Farol,2025-09-25,Recorrente
+1205,Benedito Bentes,2025-09-19,Recorrente
+1206,Antares,2025-08-06,Recorrente
+1207,Ponta Verde,2025-10-10,Recorrente
+1208,Antares,2025-05-16,Recorrente
+1209,Farol,2025-12-28,Recorrente
+1210,Jatiúca,2025-04-03,Em Risco
+1211,Farol,2025-04-19,Em Risco
+1212,Centro,2025-08-29,VIP
+1213,Farol,2025-12-21,VIP
+1214,Centro,2025-05-22,Recorrente
+1215,Farol,2025-10-18,Novo
+1216,Gruta,2025-08-25,Novo
+1217,Centro,2025-12-06,Recorrente
+1218,Ponta Verde,2025-11-08,VIP
+1219,Antares,2025-06-26,Novo
+1220,Antares,2025-05-21,Em Risco
+1221,Benedito Bentes,2025-07-08,Novo
+1222,Antares,2025-02-18,Recorrente
+1223,Jatiúca,2025-10-29,Recorrente
+1224,Gruta,2025-07-09,Novo
+1225,Farol,2025-05-16,Novo
+1226,Benedito Bentes,2025-02-12,Recorrente
+1227,Jatiúca,2025-12-19,VIP
+1228,Jatiúca,2025-03-31,Recorrente
+1229,Centro,2025-10-22,Recorrente
+1230,Antares,2025-12-07,Recorrente
+1231,Ponta Verde,2025-09-02,Novo
+1232,Ponta Verde,2025-07-11,Em Risco
+1233,Benedito Bentes,2025-11-14,Novo
+1234,Gruta,2025-04-16,Em Risco
+1235,Ponta Verde,2025-12-29,Recorrente
+1236,Farol,2025-11-06,Em Risco
+1237,Ponta Verde,2025-08-21,Novo
+1238,Benedito Bentes,2025-09-22,Recorrente
+1239,Ponta Verde,2025-12-10,Novo
+1240,Farol,2025-02-06,Novo
+1241,Centro,2025-11-01,Recorrente
+1242,Gruta,2025-02-10,Novo
+1243,Benedito Bentes,2025-01-17,Recorrente
+1244,Centro,2025-12-10,Novo
+1245,Centro,2025-10-04,Recorrente
+1246,Centro,2025-11-03,VIP
+1247,Jatiúca,2025-02-28,Recorrente
+1248,Gruta,2025-07-02,Recorrente
+1249,Antares,2025-02-10,Recorrente
+1250,Gruta,2025-02-08,VIP
+1251,Jatiúca,2025-07-11,Recorrente
+1252,Antares,2025-09-24,Recorrente
+1253,Gruta,2025-05-27,Em Risco
+1254,Centro,2025-11-29,VIP
+1255,Benedito Bentes,2025-05-07,Recorrente
+1256,Antares,2025-02-15,Recorrente
+1257,Farol,2025-02-14,VIP
+1258,Farol,2025-01-01,Recorrente
+1259,Ponta Verde,2025-06-17,Novo
+1260,Antares,2025-04-18,Novo
+1261,Benedito Bentes,2025-01-19,VIP
+1262,Jatiúca,2025-11-28,Recorrente
+1263,Centro,2025-03-13,VIP
+1264,Ponta Verde,2025-04-19,Recorrente
+1265,Farol,2025-09-25,Recorrente
+1266,Jatiúca,2025-08-28,Novo
+1267,Jatiúca,2025-10-28,Novo
+1268,Centro,2025-03-31,Em Risco
+1269,Antares,2025-04-13,Em Risco
+1270,Farol,2025-09-07,Recorrente
+1271,Benedito Bentes,2025-01-08,Recorrente
+1272,Jatiúca,2025-06-02,Recorrente
+1273,Centro,2025-12-13,Recorrente
+1274,Benedito Bentes,2025-06-23,Recorrente
+1275,Antares,2025-12-09,Novo
+1276,Farol,2025-06-07,Recorrente
+1277,Antares,2025-08-03,VIP
+1278,Jatiúca,2025-06-26,Em Risco
+1279,Benedito Bentes,2025-06-24,Novo
+1280,Benedito Bentes,2025-12-06,VIP
+1281,Benedito Bentes,2025-12-04,Recorrente
+1282,Jatiúca,2025-05-26,Recorrente
+1283,Jatiúca,2025-11-20,Novo
+1284,Antares,2025-06-10,Recorrente
+1285,Ponta Verde,2025-05-07,Recorrente
+1286,Antares,2025-03-23,Recorrente
+1287,Farol,2025-05-27,VIP
+1288,Centro,2025-08-27,VIP
+1289,Benedito Bentes,2025-03-25,Recorrente
+1290,Ponta Verde,2025-04-23,Em Risco
+1291,Centro,2025-08-13,Recorrente
+1292,Ponta Verde,2025-11-28,Novo
+1293,Gruta,2025-08-31,Recorrente
+1294,Antares,2025-05-23,Novo
+1295,Jatiúca,2025-02-10,Recorrente
+1296,Benedito Bentes,2025-09-15,Novo
+1297,Antares,2025-10-12,Novo
+1298,Centro,2025-04-15,VIP
+1299,Gruta,2025-07-21,Recorrente
+1300,Gruta,2025-11-03,Recorrente
+1301,Gruta,2025-11-27,Novo
+1302,Centro,2025-09-23,Recorrente
+1303,Centro,2025-07-29,Recorrente
+1304,Centro,2025-02-20,VIP
+1305,Centro,2025-04-28,Recorrente
+1306,Gruta,2025-07-20,Novo
+1307,Gruta,2025-02-08,Recorrente
+1308,Ponta Verde,2025-01-28,Novo
+1309,Antares,2025-09-16,Recorrente
+1310,Benedito Bentes,2025-03-25,Recorrente
+1311,Jatiúca,2025-06-04,Em Risco
+1312,Gruta,2025-04-27,Novo
+1313,Jatiúca,2025-01-02,Recorrente
+1314,Antares,2025-04-03,Novo
+1315,Antares,2025-06-15,Recorrente
+1316,Jatiúca,2025-12-16,Recorrente
+1317,Gruta,2025-10-23,Em Risco
+1318,Jatiúca,2025-09-15,Novo
+1319,Ponta Verde,2025-03-22,Novo
+1320,Farol,2025-09-25,Recorrente
+1321,Gruta,2025-08-23,Novo
+1322,Gruta,2025-11-17,Novo
+1323,Benedito Bentes,2025-11-07,Recorrente
+1324,Centro,2025-10-28,Novo
+1325,Farol,2025-12-23,Novo
+1326,Antares,2025-08-01,VIP
+1327,Gruta,2025-03-03,Recorrente
+1328,Jatiúca,2025-02-18,Novo
+1329,Farol,2025-05-07,Recorrente
+1330,Benedito Bentes,2025-08-11,Recorrente
+1331,Antares,2025-10-06,Recorrente
+1332,Centro,2025-10-21,Recorrente
+1333,Centro,2025-10-11,Novo
+1334,Benedito Bentes,2025-10-04,Recorrente
+1335,Benedito Bentes,2025-04-17,Recorrente
+1336,Jatiúca,2025-05-26,Recorrente
+1337,Gruta,2025-04-09,VIP
+1338,Centro,2025-03-14,Recorrente
+1339,Antares,2025-05-02,Recorrente
+1340,Farol,2025-01-30,Recorrente
+1341,Antares,2025-07-07,Recorrente
+1342,Ponta Verde,2025-12-30,Novo
+1343,Ponta Verde,2025-12-20,Novo
+1344,Benedito Bentes,2025-10-15,VIP
+1345,Jatiúca,2025-07-14,Recorrente
+1346,Ponta Verde,2025-06-05,Recorrente
+1347,Centro,2025-06-21,Recorrente
+1348,Antares,2025-12-01,Recorrente
+1349,Antares,2025-02-10,Novo
+1350,Benedito Bentes,2025-03-04,VIP
+1351,Gruta,2025-01-23,Novo
+1352,Gruta,2025-12-26,VIP
+1353,Farol,2025-03-16,VIP
+1354,Benedito Bentes,2025-02-17,VIP
+1355,Farol,2025-06-09,Recorrente
+1356,Gruta,2025-11-09,Novo
+1357,Benedito Bentes,2025-04-28,Recorrente
+1358,Benedito Bentes,2025-04-10,Recorrente
+1359,Benedito Bentes,2025-06-16,Recorrente
+1360,Gruta,2025-10-17,Em Risco
+1361,Farol,2025-06-05,Recorrente
+1362,Farol,2025-01-07,Recorrente
+1363,Benedito Bentes,2025-07-15,Recorrente
+1364,Ponta Verde,2025-02-25,Recorrente
+1365,Jatiúca,2025-11-17,Recorrente
+1366,Gruta,2025-07-12,VIP
+1367,Jatiúca,2025-02-16,Recorrente
+1368,Jatiúca,2025-05-28,VIP
+1369,Farol,2025-10-02,Em Risco
+1370,Farol,2025-06-06,VIP
+1371,Ponta Verde,2025-07-21,Novo
+1372,Jatiúca,2025-05-06,VIP
+1373,Jatiúca,2025-11-01,Novo
+1374,Benedito Bentes,2025-10-21,Novo
+1375,Farol,2025-03-05,Recorrente
+1376,Jatiúca,2025-11-21,Recorrente
+1377,Antares,2025-06-25,Novo
+1378,Ponta Verde,2025-04-26,Novo
+1379,Antares,2025-07-23,Novo
+1380,Antares,2025-11-17,Em Risco
+1381,Gruta,2025-01-31,Novo
+1382,Gruta,2025-04-23,Novo
+1383,Ponta Verde,2025-12-31,Recorrente
+1384,Antares,2025-11-21,Recorrente
+1385,Jatiúca,2025-12-10,Em Risco
+1386,Farol,2025-03-08,Novo
+1387,Ponta Verde,2025-03-16,Recorrente
+1388,Benedito Bentes,2025-02-14,Recorrente
+1389,Antares,2025-09-17,Em Risco
+1390,Ponta Verde,2025-06-03,Recorrente
+1391,Centro,2025-06-04,VIP
+1392,Centro,2025-12-29,Novo
+1393,Gruta,2025-08-22,Recorrente
+1394,Farol,2025-02-20,Recorrente
+1395,Jatiúca,2025-11-02,Em Risco
+1396,Farol,2025-09-19,Novo
+1397,Farol,2025-11-11,Novo
+1398,Farol,2025-05-05,Recorrente
+1399,Farol,2025-09-02,Novo
+1400,Benedito Bentes,2025-01-30,Novo
+1401,Benedito Bentes,2025-05-02,Em Risco
+1402,Gruta,2025-05-05,Recorrente
+1403,Ponta Verde,2025-02-06,Recorrente
+1404,Centro,2025-06-19,VIP
+1405,Farol,2025-05-04,Recorrente
+1406,Gruta,2025-12-23,Novo
+1407,Ponta Verde,2025-02-04,Novo
+1408,Centro,2025-03-28,Recorrente
+1409,Antares,2025-05-14,Recorrente
+1410,Jatiúca,2025-07-15,Recorrente
+1411,Benedito Bentes,2025-10-01,Novo
+1412,Antares,2025-07-20,Recorrente
+1413,Centro,2025-10-12,Em Risco
+1414,Antares,2025-03-18,VIP
+1415,Jatiúca,2025-02-28,VIP
+1416,Gruta,2025-05-06,VIP
+1417,Centro,2025-04-19,Recorrente
+1418,Antares,2025-08-12,VIP
+1419,Benedito Bentes,2025-10-05,Novo
+1420,Benedito Bentes,2025-03-09,Recorrente
+1421,Ponta Verde,2025-03-10,Recorrente
+1422,Antares,2025-06-14,Novo
+1423,Farol,2025-11-01,VIP
+1424,Antares,2025-06-11,Em Risco
+1425,Gruta,2025-12-31,Recorrente
+1426,Centro,2025-12-08,VIP
+1427,Centro,2025-11-05,Novo
+1428,Gruta,2025-12-09,Recorrente
+1429,Antares,2025-02-11,Recorrente
+1430,Gruta,2025-12-20,Recorrente
+1431,Jatiúca,2025-04-19,Em Risco
+1432,Gruta,2025-02-20,Em Risco
+1433,Benedito Bentes,2025-09-07,VIP
+1434,Gruta,2025-12-07,Recorrente
+1435,Centro,2025-01-21,Em Risco
+1436,Benedito Bentes,2025-10-27,Novo
+1437,Centro,2025-05-19,Em Risco
+1438,Ponta Verde,2025-12-25,Recorrente
+1439,Farol,2025-11-20,Novo
+1440,Centro,2025-04-02,Recorrente
+1441,Benedito Bentes,2025-10-07,Novo
+1442,Ponta Verde,2025-05-05,Novo
+1443,Centro,2025-04-21,Recorrente
+1444,Jatiúca,2025-12-20,Novo
+1445,Gruta,2025-05-19,Novo
+1446,Farol,2025-09-30,Novo
+1447,Centro,2025-04-09,Recorrente
+1448,Ponta Verde,2025-09-09,Novo
+1449,Jatiúca,2025-12-04,Recorrente
+1450,Antares,2025-04-14,Novo
+1451,Ponta Verde,2025-08-02,Em Risco
+1452,Gruta,2025-09-06,Em Risco
+1453,Ponta Verde,2025-06-01,Recorrente
+1454,Jatiúca,2025-09-07,VIP
+1455,Ponta Verde,2025-10-02,VIP
+1456,Jatiúca,2025-06-14,Em Risco
+1457,Centro,2025-12-07,Recorrente
+1458,Jatiúca,2025-01-08,Novo
+1459,Jatiúca,2025-10-11,Recorrente
+1460,Farol,2025-01-05,Recorrente
+1461,Jatiúca,2025-05-25,Recorrente
+1462,Jatiúca,2025-04-11,Recorrente
+1463,Antares,2025-06-13,Em Risco
+1464,Centro,2025-05-27,Em Risco
+1465,Gruta,2025-03-05,Novo
+1466,Farol,2025-04-01,Novo
+1467,Antares,2025-04-27,Novo
+1468,Benedito Bentes,2025-12-20,VIP
+1469,Centro,2025-09-24,Recorrente
+1470,Centro,2025-11-06,Recorrente
+1471,Benedito Bentes,2025-06-22,Recorrente
+1472,Gruta,2025-02-16,Recorrente
+1473,Jatiúca,2025-05-20,Recorrente
+1474,Antares,2025-09-03,Recorrente
+1475,Ponta Verde,2025-05-29,VIP
+1476,Farol,2025-09-03,Em Risco
+1477,Ponta Verde,2025-01-05,Em Risco
+1478,Benedito Bentes,2025-07-03,Em Risco
+1479,Centro,2025-01-20,Recorrente
+1480,Gruta,2025-02-15,Recorrente
+1481,Centro,2025-01-12,VIP
+1482,Farol,2025-03-11,Em Risco
+1483,Centro,2025-01-17,Novo
+1484,Centro,2025-05-27,Recorrente
+1485,Farol,2025-06-03,Novo
+1486,Antares,2025-10-31,Recorrente
+1487,Antares,2025-04-18,Recorrente
+1488,Farol,2025-08-24,Recorrente
+1489,Gruta,2025-11-04,Novo
+1490,Benedito Bentes,2025-12-18,Recorrente
+1491,Centro,2025-03-11,Em Risco
+1492,Gruta,2025-07-02,Novo
+1493,Centro,2025-09-07,Recorrente
+1494,Benedito Bentes,2025-08-16,Recorrente
+1495,Antares,2025-04-12,Em Risco
+1496,Gruta,2025-03-16,Novo
+1497,Jatiúca,2025-08-04,Em Risco
+1498,Jatiúca,2025-07-22,Recorrente
+1499,Jatiúca,2025-07-11,Em Risco
+1500,Antares,2025-09-06,Em Risco
+1501,Antares,2025-08-30,Novo
+1502,Benedito Bentes,2025-06-28,Novo
+1503,Centro,2025-08-07,Recorrente
+1504,Benedito Bentes,2025-03-23,Recorrente
+1505,Benedito Bentes,2025-04-02,Novo
+1506,Antares,2025-06-24,Novo
+1507,Jatiúca,2025-08-27,Recorrente
+1508,Ponta Verde,2025-09-17,Novo
+1509,Centro,2025-12-31,Novo
+1510,Antares,2025-06-12,Recorrente
+1511,Jatiúca,2025-02-17,Novo
+1512,Gruta,2025-11-25,Recorrente
+1513,Ponta Verde,2025-11-24,Recorrente
+1514,Ponta Verde,2025-04-26,Recorrente
+1515,Antares,2025-12-03,Em Risco
+1516,Farol,2025-12-03,Recorrente
+1517,Centro,2025-08-13,Recorrente
+1518,Ponta Verde,2025-12-18,Recorrente
+1519,Antares,2025-11-24,VIP
+1520,Antares,2025-05-27,Em Risco
+1521,Jatiúca,2025-03-04,Em Risco
+1522,Gruta,2025-10-21,Recorrente
+1523,Farol,2025-11-19,Novo
+1524,Centro,2025-11-21,Recorrente
+1525,Benedito Bentes,2025-01-13,Novo
+1526,Gruta,2025-07-08,Em Risco
+1527,Gruta,2025-10-14,Recorrente
+1528,Jatiúca,2025-07-27,VIP
+1529,Ponta Verde,2025-04-24,Recorrente
+1530,Ponta Verde,2025-01-22,VIP
+1531,Jatiúca,2025-12-15,Recorrente
+1532,Antares,2025-08-02,Novo
+1533,Ponta Verde,2025-06-20,Recorrente
+1534,Farol,2025-11-19,Recorrente
+1535,Centro,2025-02-23,Recorrente
+1536,Gruta,2025-10-25,Em Risco
+1537,Gruta,2025-11-16,Novo
+1538,Farol,2025-05-06,Recorrente
+1539,Ponta Verde,2025-10-04,Recorrente
+1540,Gruta,2025-07-23,Recorrente
+1541,Benedito Bentes,2025-07-13,VIP
+1542,Centro,2025-06-18,VIP
+1543,Centro,2025-06-01,VIP
+1544,Gruta,2025-02-04,Em Risco
+1545,Jatiúca,2025-07-03,VIP
+1546,Gruta,2025-10-13,Novo
+1547,Jatiúca,2025-02-26,VIP
+1548,Gruta,2025-08-10,Recorrente
+1549,Benedito Bentes,2025-10-30,Novo
+1550,Antares,2025-06-12,Novo
+1551,Centro,2025-01-19,VIP
+1552,Gruta,2025-09-21,VIP
+1553,Benedito Bentes,2025-10-09,Novo
+1554,Jatiúca,2025-04-23,VIP
+1555,Jatiúca,2025-11-23,Em Risco
+1556,Centro,2025-01-30,Novo
+1557,Farol,2025-05-15,Novo
+1558,Gruta,2025-03-08,VIP
+1559,Ponta Verde,2025-03-06,Recorrente
+1560,Jatiúca,2025-10-19,Recorrente
+1561,Antares,2025-01-25,Novo
+1562,Antares,2025-02-06,Recorrente
+1563,Jatiúca,2025-01-01,VIP
+1564,Farol,2025-02-06,Recorrente
+1565,Farol,2025-05-21,VIP
+1566,Benedito Bentes,2025-08-20,Em Risco
+1567,Antares,2025-05-16,VIP
+1568,Benedito Bentes,2025-07-07,Recorrente
+1569,Antares,2025-05-08,Novo
+1570,Gruta,2025-07-20,Recorrente
+1571,Gruta,2025-05-07,Novo
+1572,Ponta Verde,2025-09-14,VIP
+1573,Gruta,2025-06-13,Recorrente
+1574,Ponta Verde,2025-02-04,Recorrente
+1575,Gruta,2025-07-13,Recorrente
+1576,Centro,2025-07-10,VIP
+1577,Gruta,2025-04-14,Em Risco
+1578,Benedito Bentes,2025-01-23,Recorrente
+1579,Jatiúca,2025-09-22,Em Risco
+1580,Benedito Bentes,2025-10-17,Recorrente
+1581,Jatiúca,2025-09-17,Recorrente
+1582,Farol,2025-12-24,Em Risco
+1583,Benedito Bentes,2025-03-16,Recorrente
+1584,Farol,2025-12-21,Em Risco
+1585,Ponta Verde,2025-03-13,Novo
+1586,Ponta Verde,2025-09-16,Novo
+1587,Centro,2025-07-07,Em Risco
+1588,Gruta,2025-06-22,Novo
+1589,Benedito Bentes,2025-10-17,Em Risco
+1590,Farol,2025-02-14,Em Risco
+1591,Jatiúca,2025-03-02,Novo
+1592,Ponta Verde,2025-03-24,Recorrente
+1593,Gruta,2025-05-03,Novo
+1594,Ponta Verde,2025-12-24,Recorrente
+1595,Jatiúca,2025-01-16,Novo
+1596,Gruta,2025-03-07,Novo
+1597,Gruta,2025-05-25,Recorrente
+1598,Farol,2025-06-11,Recorrente
+1599,Farol,2025-08-22,Em Risco
+1600,Benedito Bentes,2025-05-24,VIP
+1601,Benedito Bentes,2025-12-24,VIP
+1602,Antares,2025-07-07,Recorrente
+1603,Antares,2025-11-18,VIP
+1604,Centro,2025-01-13,Recorrente
+1605,Ponta Verde,2025-07-03,VIP
+1606,Benedito Bentes,2025-04-21,Em Risco
+1607,Farol,2025-10-17,Recorrente
+1608,Jatiúca,2025-10-22,Recorrente
+1609,Farol,2025-08-03,VIP
+1610,Ponta Verde,2025-04-30,Em Risco
+1611,Antares,2025-02-24,VIP
+1612,Farol,2025-01-27,Recorrente
+1613,Centro,2025-04-28,Recorrente
+1614,Ponta Verde,2025-08-09,Novo
+1615,Antares,2025-08-19,VIP
+1616,Jatiúca,2025-02-22,Novo
+1617,Antares,2025-10-22,Em Risco
+1618,Gruta,2025-11-17,Novo
+1619,Centro,2025-08-21,Novo
+1620,Ponta Verde,2025-06-07,Recorrente
+1621,Jatiúca,2025-09-26,VIP
+1622,Centro,2025-01-21,Novo
+1623,Antares,2025-02-22,Recorrente
+1624,Centro,2025-10-02,Recorrente
+1625,Ponta Verde,2025-11-09,Novo
+1626,Benedito Bentes,2025-10-08,Novo
+1627,Centro,2025-08-02,VIP
+1628,Gruta,2025-01-31,Recorrente
+1629,Centro,2025-12-03,Novo
+1630,Antares,2025-07-02,VIP
+1631,Antares,2025-01-23,Em Risco
+1632,Jatiúca,2025-02-01,Recorrente
+1633,Antares,2025-03-15,Recorrente
+1634,Farol,2025-01-10,Em Risco
+1635,Ponta Verde,2025-02-23,Em Risco
+1636,Ponta Verde,2025-02-21,VIP
+1637,Benedito Bentes,2025-05-28,Recorrente
+1638,Benedito Bentes,2025-06-09,Recorrente
+1639,Ponta Verde,2025-01-14,VIP
+1640,Gruta,2025-06-27,Novo
+1641,Benedito Bentes,2025-02-22,Recorrente
+1642,Jatiúca,2025-12-01,VIP
+1643,Antares,2025-01-22,Recorrente
+1644,Ponta Verde,2025-01-30,Recorrente
+1645,Benedito Bentes,2025-07-10,Recorrente
+1646,Ponta Verde,2025-09-17,Novo
+1647,Farol,2025-07-24,Recorrente
+1648,Centro,2025-02-28,VIP
+1649,Antares,2025-09-21,Novo
+1650,Ponta Verde,2025-01-12,Novo
+1651,Centro,2025-04-29,Em Risco
+1652,Benedito Bentes,2025-10-17,Novo
+1653,Centro,2025-12-04,Recorrente
+1654,Antares,2025-09-05,Em Risco
+1655,Ponta Verde,2025-12-20,VIP
+1656,Farol,2025-05-07,Recorrente
+1657,Gruta,2025-03-16,Em Risco
+1658,Benedito Bentes,2025-12-27,Novo
+1659,Ponta Verde,2025-07-23,VIP
+1660,Antares,2025-02-18,Recorrente
+1661,Benedito Bentes,2025-03-20,VIP
+1662,Jatiúca,2025-08-29,Recorrente
+1663,Centro,2025-12-15,Recorrente
+1664,Gruta,2025-06-03,Recorrente
+1665,Antares,2025-10-01,Recorrente
+1666,Jatiúca,2025-04-06,VIP
+1667,Ponta Verde,2025-08-02,Recorrente
+1668,Farol,2025-10-21,Recorrente
+1669,Benedito Bentes,2025-07-28,Recorrente
+1670,Centro,2025-12-09,Recorrente
+1671,Benedito Bentes,2025-03-29,VIP
+1672,Gruta,2025-11-02,VIP
+1673,Ponta Verde,2025-09-21,Recorrente
+1674,Benedito Bentes,2025-11-21,Em Risco
+1675,Centro,2025-11-16,VIP
+1676,Ponta Verde,2025-06-06,Recorrente
+1677,Benedito Bentes,2025-06-05,Recorrente
+1678,Farol,2025-05-19,Em Risco
+1679,Antares,2025-05-01,Recorrente
+1680,Ponta Verde,2025-03-06,VIP
+1681,Antares,2025-04-17,Recorrente
+1682,Ponta Verde,2025-05-27,Recorrente
+1683,Farol,2025-05-17,Novo
+1684,Antares,2025-06-11,Recorrente
+1685,Jatiúca,2025-04-10,Em Risco
+1686,Centro,2025-12-04,Recorrente
+1687,Jatiúca,2025-11-03,Recorrente
+1688,Benedito Bentes,2025-05-21,Em Risco
+1689,Farol,2025-03-24,Recorrente
+1690,Jatiúca,2025-06-26,Recorrente
+1691,Ponta Verde,2025-07-17,VIP
+1692,Benedito Bentes,2025-04-22,VIP
+1693,Benedito Bentes,2025-02-25,Novo
+1694,Jatiúca,2025-06-28,Recorrente
+1695,Jatiúca,2025-07-05,Recorrente
+1696,Farol,2025-08-06,Recorrente
+1697,Centro,2025-11-12,Recorrente
+1698,Jatiúca,2025-08-05,Recorrente
+1699,Gruta,2025-04-30,Novo
+1700,Jatiúca,2025-06-24,Recorrente
+1701,Antares,2025-01-23,Novo
+1702,Ponta Verde,2025-08-01,Recorrente
+1703,Gruta,2025-08-23,Em Risco
+1704,Gruta,2025-01-13,VIP
+1705,Antares,2025-04-11,Recorrente
+1706,Antares,2025-01-24,Novo
+1707,Benedito Bentes,2025-12-30,Novo
+1708,Centro,2025-01-11,Recorrente
+1709,Ponta Verde,2025-09-30,Novo
+1710,Farol,2025-10-08,Recorrente
+1711,Gruta,2025-04-04,Novo
+1712,Farol,2025-07-20,VIP
+1713,Jatiúca,2025-01-21,Recorrente
+1714,Jatiúca,2025-12-06,Novo
+1715,Farol,2025-07-30,VIP
+1716,Jatiúca,2025-05-20,Recorrente
+1717,Centro,2025-10-20,Novo
+1718,Antares,2025-10-25,Recorrente
+1719,Jatiúca,2025-04-11,Recorrente
+1720,Benedito Bentes,2025-10-31,VIP
+1721,Jatiúca,2025-12-25,Novo
+1722,Ponta Verde,2025-01-28,Recorrente
+1723,Centro,2025-02-10,Recorrente
+1724,Ponta Verde,2025-12-21,Novo
+1725,Ponta Verde,2025-10-30,Em Risco
+1726,Benedito Bentes,2025-05-26,VIP
+1727,Centro,2025-09-13,Recorrente
+1728,Centro,2025-08-15,Recorrente
+1729,Centro,2025-08-24,Novo
+1730,Centro,2025-12-27,Em Risco
+1731,Centro,2025-01-13,Novo
+1732,Benedito Bentes,2025-07-29,Novo
+1733,Jatiúca,2025-08-17,Recorrente
+1734,Ponta Verde,2025-04-10,Recorrente
+1735,Centro,2025-01-31,Recorrente
+1736,Gruta,2025-01-16,Novo
+1737,Jatiúca,2025-05-17,Recorrente
+1738,Jatiúca,2025-11-25,Recorrente
+1739,Ponta Verde,2025-06-15,Novo
+1740,Benedito Bentes,2025-11-06,Em Risco
+1741,Farol,2025-04-10,Novo
+1742,Farol,2025-04-19,Recorrente
+1743,Jatiúca,2025-12-09,Recorrente
+1744,Antares,2025-06-22,Recorrente
+1745,Antares,2025-08-25,Recorrente
+1746,Ponta Verde,2025-06-11,VIP
+1747,Farol,2025-08-04,Novo
+1748,Jatiúca,2025-09-21,Em Risco
+1749,Benedito Bentes,2025-09-20,Recorrente
+1750,Farol,2025-10-19,Recorrente
+1751,Jatiúca,2025-10-01,Recorrente
+1752,Jatiúca,2025-01-03,Recorrente
+1753,Centro,2025-01-28,VIP
+1754,Benedito Bentes,2025-11-22,VIP
+1755,Centro,2025-05-29,VIP
+1756,Ponta Verde,2025-01-28,Em Risco
+1757,Centro,2025-11-06,VIP
+1758,Gruta,2025-03-06,Recorrente
+1759,Centro,2025-12-22,Recorrente
+1760,Gruta,2025-01-21,Recorrente
+1761,Farol,2025-09-09,Novo
+1762,Antares,2025-08-23,VIP
+1763,Jatiúca,2025-08-15,Recorrente
+1764,Gruta,2025-01-13,Novo
+1765,Benedito Bentes,2025-11-09,Novo
+1766,Centro,2025-02-18,Recorrente
+1767,Gruta,2025-04-28,Recorrente
+1768,Benedito Bentes,2025-02-23,Recorrente
+1769,Antares,2025-05-18,Recorrente
+1770,Antares,2025-02-22,Recorrente
+1771,Centro,2025-02-13,Recorrente
+1772,Ponta Verde,2025-10-30,Novo
+1773,Centro,2025-02-22,Novo
+1774,Farol,2025-03-15,Recorrente
+1775,Gruta,2025-02-15,Recorrente
+1776,Jatiúca,2025-01-13,Novo
+1777,Ponta Verde,2025-06-14,Recorrente
+1778,Centro,2025-04-12,Novo
+1779,Benedito Bentes,2025-10-07,Recorrente
+1780,Ponta Verde,2025-09-15,Recorrente
+1781,Gruta,2025-12-03,Recorrente
+1782,Ponta Verde,2025-12-22,VIP
+1783,Gruta,2025-05-18,Recorrente
+1784,Centro,2025-06-12,Em Risco
+1785,Gruta,2025-04-21,Recorrente
+1786,Ponta Verde,2025-04-12,Recorrente
+1787,Benedito Bentes,2025-01-17,Recorrente
+1788,Antares,2025-09-25,Recorrente
+1789,Ponta Verde,2025-07-01,Recorrente
+1790,Gruta,2025-01-24,Recorrente
+1791,Antares,2025-01-29,Novo
+1792,Gruta,2025-06-20,Novo
+1793,Benedito Bentes,2025-08-16,Recorrente
+1794,Gruta,2025-07-07,Recorrente
+1795,Centro,2025-12-12,Recorrente
+1796,Jatiúca,2025-08-18,Novo
+1797,Ponta Verde,2025-11-17,VIP
+1798,Jatiúca,2025-12-06,Em Risco
+1799,Gruta,2025-04-29,Em Risco
+1800,Benedito Bentes,2025-06-05,Recorrente
+1801,Ponta Verde,2025-09-29,VIP
+1802,Gruta,2025-06-24,Em Risco
+1803,Antares,2025-04-14,Recorrente
+1804,Farol,2025-04-02,Recorrente
+1805,Gruta,2025-07-05,Em Risco
+1806,Jatiúca,2025-10-10,Recorrente
+1807,Ponta Verde,2025-06-30,Recorrente
+1808,Jatiúca,2025-06-19,Novo
+1809,Ponta Verde,2025-07-06,Novo
+1810,Gruta,2025-06-24,VIP
+1811,Centro,2025-08-10,Recorrente
+1812,Antares,2025-08-21,Recorrente
+1813,Gruta,2025-06-11,Novo
+1814,Jatiúca,2025-05-14,Recorrente
+1815,Farol,2025-08-12,Recorrente
+1816,Farol,2025-06-02,Novo
+1817,Benedito Bentes,2025-02-02,Em Risco
+1818,Ponta Verde,2025-02-24,Novo
+1819,Jatiúca,2025-01-07,Recorrente
+1820,Benedito Bentes,2025-09-01,Recorrente
+1821,Jatiúca,2025-11-09,Recorrente
+1822,Ponta Verde,2025-05-06,VIP
+1823,Gruta,2025-01-12,VIP
+1824,Gruta,2025-01-16,VIP
+1825,Farol,2025-07-27,Novo
+1826,Gruta,2025-02-12,Novo
+1827,Gruta,2025-05-15,Recorrente
+1828,Centro,2025-08-16,Recorrente
+1829,Farol,2025-04-21,VIP
+1830,Benedito Bentes,2025-11-03,VIP
+1831,Antares,2025-06-09,VIP
+1832,Centro,2025-11-27,Em Risco
+1833,Benedito Bentes,2025-09-21,VIP
+1834,Ponta Verde,2025-08-13,Recorrente
+1835,Centro,2025-08-05,Recorrente
+1836,Benedito Bentes,2025-02-14,Recorrente
+1837,Ponta Verde,2025-08-02,Novo
+1838,Farol,2025-02-28,Novo
+1839,Antares,2025-05-12,Recorrente
+1840,Ponta Verde,2025-04-14,VIP
+1841,Gruta,2025-07-14,Novo
+1842,Jatiúca,2025-06-06,VIP
+1843,Ponta Verde,2025-04-08,VIP
+1844,Ponta Verde,2025-08-14,Recorrente
+1845,Antares,2025-07-24,Novo
+1846,Jatiúca,2025-03-20,Novo
+1847,Gruta,2025-05-04,VIP
+1848,Benedito Bentes,2025-08-06,VIP
+1849,Benedito Bentes,2025-01-04,Em Risco
+1850,Ponta Verde,2025-03-31,Recorrente
+1851,Jatiúca,2025-04-14,Novo
+1852,Jatiúca,2025-04-29,Novo
+1853,Gruta,2025-05-13,VIP
+1854,Antares,2025-11-08,Novo
+1855,Farol,2025-04-06,Recorrente
+1856,Benedito Bentes,2025-11-27,Recorrente
+1857,Antares,2025-05-23,Novo
+1858,Centro,2025-10-15,Novo
+1859,Benedito Bentes,2025-01-28,Recorrente
+1860,Antares,2025-10-05,Recorrente
+1861,Benedito Bentes,2025-08-21,Novo
+1862,Farol,2025-01-17,VIP
+1863,Centro,2025-02-28,VIP
+1864,Farol,2025-03-31,Recorrente
+1865,Gruta,2025-07-18,VIP
+1866,Centro,2025-12-28,Recorrente
+1867,Ponta Verde,2025-01-26,Recorrente
+1868,Antares,2025-01-25,Em Risco
+1869,Centro,2025-10-28,VIP
+1870,Gruta,2025-12-05,VIP
+1871,Gruta,2025-09-24,Novo
+1872,Farol,2025-06-30,Novo
+1873,Benedito Bentes,2025-12-26,Em Risco
+1874,Centro,2025-03-09,Recorrente
+1875,Antares,2025-12-17,Recorrente
+1876,Centro,2025-11-17,VIP
+1877,Jatiúca,2025-02-18,VIP
+1878,Benedito Bentes,2025-06-24,Em Risco
+1879,Antares,2025-02-21,Recorrente
+1880,Antares,2025-04-12,Em Risco
+1881,Ponta Verde,2025-08-04,Novo
+1882,Farol,2025-07-07,Novo
+1883,Ponta Verde,2025-02-26,Recorrente
+1884,Antares,2025-02-16,Novo
+1885,Benedito Bentes,2025-06-08,Recorrente
+1886,Centro,2025-06-23,Recorrente
+1887,Centro,2025-08-30,Recorrente
+1888,Benedito Bentes,2025-10-09,Novo
+1889,Antares,2025-08-29,Recorrente
+1890,Gruta,2025-01-05,Recorrente
+1891,Centro,2025-03-25,Recorrente
+1892,Gruta,2025-11-04,VIP
+1893,Centro,2025-12-27,VIP
+1894,Centro,2025-09-05,Recorrente
+1895,Farol,2025-02-23,VIP
+1896,Farol,2025-06-10,Novo
+1897,Jatiúca,2025-08-14,Recorrente
+1898,Ponta Verde,2025-01-15,VIP
+1899,Benedito Bentes,2025-08-12,Recorrente
+1900,Benedito Bentes,2025-03-02,Em Risco
+1901,Benedito Bentes,2025-05-02,Recorrente
+1902,Jatiúca,2025-10-04,VIP
+1903,Farol,2025-02-15,Recorrente
+1904,Antares,2025-10-21,Recorrente
+1905,Gruta,2025-03-03,Recorrente
+1906,Gruta,2025-03-27,VIP
+1907,Antares,2025-07-29,Recorrente
+1908,Jatiúca,2025-03-19,Em Risco
+1909,Antares,2025-07-21,Recorrente
+1910,Benedito Bentes,2025-10-29,Novo
+1911,Ponta Verde,2025-08-11,Recorrente
+1912,Centro,2025-08-10,Recorrente
+1913,Gruta,2025-01-03,Em Risco
+1914,Farol,2025-01-06,Recorrente
+1915,Farol,2025-04-03,Recorrente
+1916,Jatiúca,2025-01-08,Recorrente
+1917,Farol,2025-08-23,Recorrente
+1918,Benedito Bentes,2025-04-18,Em Risco
+1919,Gruta,2025-06-10,Novo
+1920,Antares,2025-07-28,Recorrente
+1921,Benedito Bentes,2025-08-28,Em Risco
+1922,Jatiúca,2025-11-27,Em Risco
+1923,Benedito Bentes,2025-11-29,Recorrente
+1924,Antares,2025-02-19,Recorrente
+1925,Ponta Verde,2025-01-11,Recorrente
+1926,Jatiúca,2025-12-17,Recorrente
+1927,Ponta Verde,2025-06-05,VIP
+1928,Centro,2025-03-11,Recorrente
+1929,Ponta Verde,2025-06-18,Recorrente
+1930,Centro,2025-09-29,Novo
+1931,Centro,2025-03-09,Recorrente
+1932,Ponta Verde,2025-12-21,Novo
+1933,Jatiúca,2025-09-09,Novo
+1934,Antares,2025-02-17,Recorrente
+1935,Benedito Bentes,2025-07-03,Novo
+1936,Benedito Bentes,2025-11-16,Novo
+1937,Antares,2025-07-06,Recorrente
+1938,Gruta,2025-03-31,Novo
+1939,Gruta,2025-11-28,Novo
+1940,Centro,2025-05-19,Recorrente
+1941,Centro,2025-12-23,Novo
+1942,Jatiúca,2025-03-30,Recorrente
+1943,Farol,2025-10-01,Novo
+1944,Ponta Verde,2025-01-19,VIP
+1945,Centro,2025-11-07,Em Risco
+1946,Benedito Bentes,2025-12-24,VIP
+1947,Jatiúca,2025-06-03,Recorrente
+1948,Ponta Verde,2025-09-17,Em Risco
+1949,Jatiúca,2025-04-18,Recorrente
+1950,Ponta Verde,2025-10-12,Novo
+1951,Ponta Verde,2025-02-28,Recorrente
+1952,Antares,2025-05-05,Em Risco
+1953,Centro,2025-12-20,Recorrente
+1954,Jatiúca,2025-09-30,Novo
+1955,Jatiúca,2025-04-17,VIP
+1956,Antares,2025-10-26,VIP
+1957,Benedito Bentes,2025-09-02,Novo
+1958,Benedito Bentes,2025-12-02,Recorrente
+1959,Gruta,2025-09-04,Novo
+1960,Centro,2025-01-08,VIP
+1961,Centro,2025-05-21,Recorrente
+1962,Farol,2025-12-28,Recorrente
+1963,Antares,2025-01-08,VIP
+1964,Benedito Bentes,2025-12-18,Recorrente
+1965,Ponta Verde,2025-04-04,Recorrente
+1966,Jatiúca,2025-11-17,Recorrente
+1967,Centro,2025-02-08,Recorrente
+1968,Jatiúca,2025-03-22,Recorrente
+1969,Jatiúca,2025-07-06,Novo
+1970,Farol,2025-03-25,Recorrente
+1971,Benedito Bentes,2025-03-29,Novo
+1972,Centro,2025-08-30,Recorrente
+1973,Jatiúca,2025-12-08,Em Risco
+1974,Centro,2025-04-03,Em Risco
+1975,Ponta Verde,2025-03-27,Recorrente
+1976,Farol,2025-02-13,Recorrente
+1977,Ponta Verde,2025-05-17,Recorrente
+1978,Centro,2025-03-15,VIP
+1979,Gruta,2025-02-05,Novo
+1980,Centro,2025-04-11,Em Risco
+1981,Benedito Bentes,2025-06-05,Recorrente
+1982,Jatiúca,2025-09-12,Em Risco
+1983,Jatiúca,2025-06-20,VIP
+1984,Ponta Verde,2025-08-04,VIP
+1985,Farol,2025-06-19,Recorrente
+1986,Gruta,2025-09-09,Novo
+1987,Antares,2025-12-26,Recorrente
+1988,Jatiúca,2025-11-18,Recorrente
+1989,Benedito Bentes,2025-02-24,Novo
+1990,Ponta Verde,2025-04-01,Recorrente
+1991,Ponta Verde,2025-10-05,Recorrente
+1992,Antares,2025-04-11,Recorrente
+1993,Benedito Bentes,2025-06-04,Recorrente
+1994,Farol,2025-12-15,Novo
+1995,Benedito Bentes,2025-12-30,Em Risco
+1996,Farol,2025-05-21,Novo
+1997,Benedito Bentes,2025-06-22,Recorrente
+1998,Benedito Bentes,2025-01-10,Recorrente
+1999,Centro,2025-08-16,VIP
+2000,Ponta Verde,2025-09-22,Novo
+2001,Benedito Bentes,2025-09-05,Recorrente
+2002,Antares,2025-09-04,Recorrente
+2003,Benedito Bentes,2025-06-04,Novo
+2004,Jatiúca,2025-02-03,Recorrente
+2005,Ponta Verde,2025-05-09,Em Risco
+2006,Jatiúca,2025-06-09,Em Risco
+2007,Ponta Verde,2025-03-30,Novo
+2008,Jatiúca,2025-04-03,Novo
+2009,Benedito Bentes,2025-11-23,Recorrente
+2010,Benedito Bentes,2025-08-29,Recorrente
+2011,Centro,2025-11-19,Novo
+2012,Antares,2025-04-27,Novo
+2013,Jatiúca,2025-04-04,Em Risco
+2014,Farol,2025-06-12,Em Risco
+2015,Centro,2025-04-09,Novo
+2016,Jatiúca,2025-04-23,Recorrente
+2017,Jatiúca,2025-12-25,Recorrente
+2018,Centro,2025-04-01,Novo
+2019,Benedito Bentes,2025-12-12,Recorrente
+2020,Jatiúca,2025-07-25,Recorrente
+2021,Benedito Bentes,2025-01-17,Em Risco
+2022,Centro,2025-10-01,VIP
+2023,Benedito Bentes,2025-06-22,Recorrente
+2024,Ponta Verde,2025-04-26,Recorrente
+2025,Farol,2025-12-15,Recorrente
+2026,Gruta,2025-06-30,Recorrente
+2027,Jatiúca,2025-04-01,Recorrente
+2028,Antares,2025-03-23,Novo
+2029,Farol,2025-11-20,Novo
+2030,Gruta,2025-04-24,Recorrente
+2031,Benedito Bentes,2025-09-14,Em Risco
+2032,Jatiúca,2025-02-27,Novo
+2033,Benedito Bentes,2025-06-03,Recorrente
+2034,Ponta Verde,2025-12-31,Recorrente
+2035,Centro,2025-04-26,Recorrente
+2036,Jatiúca,2025-12-09,Novo
+2037,Gruta,2025-09-23,Em Risco
+2038,Gruta,2025-11-11,Em Risco
+2039,Ponta Verde,2025-07-22,Recorrente
+2040,Ponta Verde,2025-02-10,Recorrente
+2041,Jatiúca,2025-04-15,Novo
+2042,Benedito Bentes,2025-07-12,Recorrente
+2043,Antares,2025-10-05,VIP
+2044,Gruta,2025-12-20,Novo
+2045,Gruta,2025-08-25,Recorrente
+2046,Ponta Verde,2025-08-09,Recorrente
+2047,Farol,2025-03-09,Recorrente
+2048,Ponta Verde,2025-07-16,Em Risco
+2049,Antares,2025-09-13,Novo
+2050,Benedito Bentes,2025-05-19,VIP
+2051,Benedito Bentes,2025-11-08,Recorrente
+2052,Farol,2025-05-29,VIP
+2053,Gruta,2025-04-09,Recorrente
+2054,Ponta Verde,2025-03-17,Recorrente
+2055,Benedito Bentes,2025-10-09,Em Risco
+2056,Antares,2025-04-19,Recorrente
+2057,Jatiúca,2025-07-07,Recorrente
+2058,Centro,2025-07-18,Recorrente
+2059,Centro,2025-10-30,VIP
+2060,Centro,2025-11-23,Recorrente
+2061,Gruta,2025-06-03,Em Risco
+2062,Ponta Verde,2025-02-09,Recorrente
+2063,Farol,2025-05-13,Recorrente
+2064,Benedito Bentes,2025-05-12,VIP
+2065,Jatiúca,2025-10-06,Recorrente
+2066,Antares,2025-12-28,Em Risco
+2067,Jatiúca,2025-03-25,Em Risco
+2068,Antares,2025-08-30,Recorrente
+2069,Gruta,2025-04-26,Novo
+2070,Ponta Verde,2025-04-19,Novo
+2071,Centro,2025-08-09,VIP
+2072,Ponta Verde,2025-02-10,Em Risco
+2073,Gruta,2025-05-27,Novo
+2074,Farol,2025-04-22,Novo
+2075,Farol,2025-04-13,Novo
+2076,Gruta,2025-02-15,VIP
+2077,Antares,2025-11-20,Recorrente
+2078,Benedito Bentes,2025-09-28,Recorrente
+2079,Benedito Bentes,2025-07-14,Recorrente
+2080,Antares,2025-10-07,VIP
+2081,Farol,2025-10-10,Recorrente
+2082,Farol,2025-02-09,Recorrente
+2083,Farol,2025-07-08,Novo
+2084,Ponta Verde,2025-06-13,Recorrente
+2085,Farol,2025-01-24,VIP
+2086,Jatiúca,2025-01-24,Em Risco
+2087,Centro,2025-01-04,Novo
+2088,Farol,2025-11-19,Novo
+2089,Antares,2025-10-17,Novo
+2090,Centro,2025-06-30,Recorrente
+2091,Ponta Verde,2025-09-05,VIP
+2092,Antares,2025-04-26,Novo
+2093,Centro,2025-10-06,Recorrente
+2094,Antares,2025-12-31,Recorrente
+2095,Ponta Verde,2025-03-10,Novo
+2096,Jatiúca,2025-12-17,Recorrente
+2097,Ponta Verde,2025-09-11,Recorrente
+2098,Ponta Verde,2025-06-30,Recorrente
+2099,Antares,2025-11-14,VIP
+2100,Gruta,2025-06-18,Recorrente
+2101,Benedito Bentes,2025-11-09,Novo
+2102,Farol,2025-09-06,Em Risco
+2103,Farol,2025-07-07,Recorrente
+2104,Jatiúca,2025-02-23,VIP
+2105,Jatiúca,2025-11-22,Novo
+2106,Farol,2025-12-23,Novo
+2107,Benedito Bentes,2025-11-09,Novo
+2108,Farol,2025-05-18,Novo
+2109,Gruta,2025-06-17,Recorrente
+2110,Benedito Bentes,2025-04-13,Em Risco
+2111,Jatiúca,2025-03-26,Recorrente
+2112,Centro,2025-11-13,Recorrente
+2113,Antares,2025-07-31,Recorrente
+2114,Gruta,2025-01-03,Novo
+2115,Gruta,2025-06-28,Recorrente
+2116,Jatiúca,2025-12-08,Recorrente
+2117,Jatiúca,2025-10-30,VIP
+2118,Ponta Verde,2025-11-28,Em Risco
+2119,Gruta,2025-02-07,Recorrente
+2120,Ponta Verde,2025-08-27,Recorrente
+2121,Ponta Verde,2025-06-18,Em Risco
+2122,Antares,2025-12-09,VIP
+2123,Ponta Verde,2025-11-10,Recorrente
+2124,Benedito Bentes,2025-11-02,Em Risco
+2125,Farol,2025-01-30,Novo
+2126,Centro,2025-07-09,Em Risco
+2127,Jatiúca,2025-12-23,Novo
+2128,Benedito Bentes,2025-01-25,Recorrente
+2129,Centro,2025-04-22,Em Risco
+2130,Gruta,2025-07-25,Recorrente
+2131,Gruta,2025-07-04,Recorrente
+2132,Gruta,2025-02-16,Recorrente
+2133,Benedito Bentes,2025-08-16,Em Risco
+2134,Benedito Bentes,2025-02-08,VIP
+2135,Jatiúca,2025-01-16,VIP
+2136,Farol,2025-01-22,Recorrente
+2137,Ponta Verde,2025-08-01,VIP
+2138,Gruta,2025-11-06,Recorrente
+2139,Antares,2025-05-29,Recorrente
+2140,Farol,2025-08-29,VIP
+2141,Antares,2025-09-29,Recorrente
+2142,Jatiúca,2025-02-28,Novo
+2143,Jatiúca,2025-10-14,Novo
+2144,Jatiúca,2025-07-21,Novo
+2145,Centro,2025-02-01,Em Risco
+2146,Antares,2025-06-11,Recorrente
+2147,Farol,2025-09-12,VIP
+2148,Farol,2025-09-11,Recorrente
+2149,Benedito Bentes,2025-01-09,Recorrente
+2150,Benedito Bentes,2025-05-19,Recorrente
+2151,Gruta,2025-01-10,VIP
+2152,Benedito Bentes,2025-08-02,Recorrente
+2153,Jatiúca,2025-09-30,Em Risco
+2154,Farol,2025-11-20,Recorrente
+2155,Antares,2025-02-17,Recorrente
+2156,Jatiúca,2025-04-21,Recorrente
+2157,Centro,2025-06-02,Em Risco
+2158,Benedito Bentes,2025-05-03,VIP
+2159,Jatiúca,2025-12-23,Novo
+2160,Jatiúca,2025-04-12,Recorrente
+2161,Centro,2025-08-29,Recorrente
+2162,Ponta Verde,2025-11-17,VIP
+2163,Farol,2025-07-10,Novo
+2164,Antares,2025-08-05,Em Risco
+2165,Gruta,2025-02-20,Em Risco
+2166,Ponta Verde,2025-10-19,Novo
+2167,Benedito Bentes,2025-03-22,Em Risco
+2168,Jatiúca,2025-03-29,Novo
+2169,Centro,2025-07-13,Novo
+2170,Centro,2025-04-14,Novo
+2171,Farol,2025-09-28,Novo
+2172,Ponta Verde,2025-04-06,VIP
+2173,Gruta,2025-07-17,Novo
+2174,Farol,2025-01-01,Recorrente
+2175,Jatiúca,2025-06-16,Novo
+2176,Farol,2025-05-06,Recorrente
+2177,Antares,2025-11-09,Novo
+2178,Centro,2025-03-22,Recorrente
+2179,Centro,2025-09-08,Novo
+2180,Benedito Bentes,2025-06-18,Em Risco
+2181,Benedito Bentes,2025-03-14,VIP
+2182,Gruta,2025-05-21,Novo
+2183,Jatiúca,2025-03-11,Em Risco
+2184,Antares,2025-09-19,Novo
+2185,Ponta Verde,2025-12-06,Novo
+2186,Farol,2025-11-04,Novo
+2187,Gruta,2025-09-02,Recorrente
+2188,Jatiúca,2025-01-03,Recorrente
+2189,Benedito Bentes,2025-12-03,VIP
+2190,Farol,2025-03-04,Recorrente
+2191,Benedito Bentes,2025-02-18,VIP
+2192,Farol,2025-03-17,Novo
+2193,Ponta Verde,2025-06-24,VIP
+2194,Jatiúca,2025-04-19,Novo
+2195,Farol,2025-07-02,Novo
+2196,Antares,2025-07-11,Novo
+2197,Gruta,2025-03-06,Novo
+2198,Centro,2025-12-03,Recorrente
+2199,Antares,2025-09-28,VIP
+2200,Antares,2025-04-10,Novo
+2201,Gruta,2025-02-01,VIP
+2202,Centro,2025-12-18,Recorrente
+2203,Antares,2025-05-08,Em Risco
+2204,Farol,2025-12-05,Novo
+2205,Farol,2025-02-12,Recorrente
+2206,Farol,2025-03-19,Em Risco
+2207,Centro,2025-11-10,Recorrente
+2208,Antares,2025-10-16,Recorrente
+2209,Centro,2025-09-27,Novo
+2210,Farol,2025-06-11,Recorrente
+2211,Gruta,2025-07-08,Recorrente
+2212,Antares,2025-09-04,VIP
+2213,Antares,2025-08-04,Novo
+2214,Benedito Bentes,2025-11-11,Recorrente
+2215,Benedito Bentes,2025-12-05,Recorrente
+2216,Ponta Verde,2025-06-17,Recorrente
+2217,Jatiúca,2025-12-05,Recorrente
+2218,Benedito Bentes,2025-07-12,VIP
+2219,Centro,2025-10-10,Recorrente
+2220,Benedito Bentes,2025-12-02,Em Risco
+2221,Ponta Verde,2025-01-13,Novo
+2222,Antares,2025-08-28,Novo
+2223,Ponta Verde,2025-11-16,Recorrente
+2224,Antares,2025-05-27,Novo
+2225,Gruta,2025-07-23,Novo
+2226,Gruta,2025-03-21,Novo
+2227,Antares,2025-02-12,VIP
+2228,Jatiúca,2025-03-30,Novo
+2229,Benedito Bentes,2025-05-28,VIP
+2230,Centro,2025-04-05,Novo
+2231,Centro,2025-05-31,Em Risco
+2232,Farol,2025-01-02,VIP
+2233,Antares,2025-01-22,Novo
+2234,Centro,2025-11-09,VIP
+2235,Jatiúca,2025-11-24,Recorrente
+2236,Antares,2025-01-07,VIP
+2237,Jatiúca,2025-07-25,Recorrente
+2238,Centro,2025-04-24,Recorrente
+2239,Centro,2025-09-29,VIP
+2240,Farol,2025-03-24,Recorrente
+2241,Centro,2025-06-28,Novo
+2242,Antares,2025-07-29,VIP
+2243,Gruta,2025-11-24,Recorrente
+2244,Antares,2025-05-04,Recorrente
+2245,Antares,2025-04-23,Novo
+2246,Farol,2025-01-12,Recorrente
+2247,Farol,2025-05-06,Em Risco
+2248,Centro,2025-02-22,Recorrente
+2249,Ponta Verde,2025-11-27,Recorrente
+2250,Ponta Verde,2025-10-10,Recorrente
+2251,Farol,2025-05-20,VIP
+2252,Centro,2025-04-07,Recorrente
+2253,Ponta Verde,2025-01-05,Recorrente
+2254,Centro,2025-02-26,Em Risco
+2255,Centro,2025-11-30,Recorrente
+2256,Centro,2025-03-10,Novo
+2257,Benedito Bentes,2025-04-28,Novo
+2258,Antares,2025-02-28,Recorrente
+2259,Centro,2025-02-02,Novo
+2260,Benedito Bentes,2025-11-14,Recorrente
+2261,Farol,2025-02-19,Em Risco
+2262,Ponta Verde,2025-01-19,Novo
+2263,Antares,2025-08-02,VIP
+2264,Gruta,2025-07-16,Recorrente
+2265,Ponta Verde,2025-02-16,VIP
+2266,Antares,2025-06-16,VIP
+2267,Gruta,2025-10-16,Novo
+2268,Ponta Verde,2025-05-21,Recorrente
+2269,Antares,2025-03-25,Novo
+2270,Ponta Verde,2025-07-01,Em Risco
+2271,Ponta Verde,2025-03-20,Em Risco
+2272,Gruta,2025-08-03,Recorrente
+2273,Ponta Verde,2025-01-14,Recorrente
+2274,Ponta Verde,2025-08-03,Recorrente
+2275,Gruta,2025-05-08,VIP
+2276,Farol,2025-11-06,Recorrente
+2277,Centro,2025-09-05,Recorrente
+2278,Jatiúca,2025-01-29,Recorrente
+2279,Benedito Bentes,2025-10-07,Novo
+2280,Jatiúca,2025-12-04,VIP
+2281,Jatiúca,2025-11-15,Novo
+2282,Antares,2025-07-21,Recorrente
+2283,Centro,2025-12-27,Novo
+2284,Antares,2025-02-26,Novo
+2285,Centro,2025-08-06,Recorrente
+2286,Gruta,2025-03-03,Em Risco
+2287,Gruta,2025-06-06,VIP
+2288,Centro,2025-07-21,Novo
+2289,Ponta Verde,2025-01-17,Novo
+2290,Farol,2025-11-18,Em Risco
+2291,Ponta Verde,2025-01-06,Recorrente
+2292,Farol,2025-02-27,Novo
+2293,Antares,2025-11-21,Em Risco
+2294,Farol,2025-11-14,VIP
+2295,Antares,2025-06-18,Em Risco
+2296,Gruta,2025-03-23,Em Risco
+2297,Jatiúca,2025-08-07,Em Risco
+2298,Gruta,2025-06-26,Novo
+2299,Gruta,2025-07-23,Novo
+2300,Jatiúca,2025-03-12,Recorrente
+2301,Farol,2025-09-23,Recorrente
+2302,Farol,2025-04-08,Recorrente
+2303,Antares,2025-12-11,Recorrente
+2304,Ponta Verde,2025-10-18,Recorrente
+2305,Antares,2025-07-27,Recorrente
+2306,Ponta Verde,2025-01-02,Novo
+2307,Gruta,2025-05-04,Recorrente
+2308,Jatiúca,2025-10-07,Recorrente
+2309,Gruta,2025-03-15,VIP
+2310,Centro,2025-06-15,Novo
+2311,Farol,2025-01-22,Recorrente
+2312,Ponta Verde,2025-06-03,VIP
+2313,Antares,2025-10-22,Recorrente
+2314,Jatiúca,2025-08-07,Novo
+2315,Ponta Verde,2025-06-06,Recorrente
+2316,Antares,2025-08-18,Recorrente
+2317,Farol,2025-01-20,Em Risco
+2318,Gruta,2025-02-10,Novo
+2319,Farol,2025-05-28,Recorrente
+2320,Benedito Bentes,2025-04-18,Novo
+2321,Centro,2025-03-25,Recorrente
+2322,Benedito Bentes,2025-11-18,Recorrente
+2323,Jatiúca,2025-11-05,Recorrente
+2324,Ponta Verde,2025-10-17,Recorrente
+2325,Jatiúca,2025-11-19,Novo
+2326,Gruta,2025-05-14,Recorrente
+2327,Antares,2025-07-26,Recorrente
+2328,Farol,2025-10-10,Recorrente
+2329,Benedito Bentes,2025-09-23,Em Risco
+2330,Benedito Bentes,2025-03-14,Recorrente
+2331,Gruta,2025-12-18,Recorrente
+2332,Benedito Bentes,2025-02-17,Novo
+2333,Gruta,2025-11-22,Recorrente
+2334,Jatiúca,2025-08-21,VIP
+2335,Farol,2025-04-10,Recorrente
+2336,Ponta Verde,2025-02-28,VIP
+2337,Antares,2025-09-15,Recorrente
+2338,Ponta Verde,2025-03-06,VIP
+2339,Jatiúca,2025-03-24,Novo
+2340,Antares,2025-06-03,Em Risco
+2341,Benedito Bentes,2025-09-23,Recorrente
+2342,Centro,2025-11-05,Recorrente
+2343,Jatiúca,2025-03-20,Recorrente
+2344,Jatiúca,2025-11-11,Recorrente
+2345,Farol,2025-05-30,Em Risco
+2346,Ponta Verde,2025-02-17,Novo
+2347,Jatiúca,2025-09-05,Novo
+2348,Jatiúca,2025-10-05,Recorrente
+2349,Benedito Bentes,2025-12-22,Recorrente
+2350,Benedito Bentes,2025-04-08,Recorrente
+2351,Antares,2025-01-25,Recorrente
+2352,Gruta,2025-10-11,Recorrente
+2353,Gruta,2025-10-28,Em Risco
+2354,Centro,2025-03-09,Recorrente
+2355,Gruta,2025-01-07,Novo
+2356,Farol,2025-11-01,VIP
+2357,Centro,2025-05-17,Recorrente
+2358,Antares,2025-06-13,Recorrente
+2359,Benedito Bentes,2025-03-24,Recorrente
+2360,Gruta,2025-05-18,Novo
+2361,Ponta Verde,2025-03-14,Recorrente
+2362,Benedito Bentes,2025-08-25,Em Risco
+2363,Farol,2025-02-15,Novo
+2364,Benedito Bentes,2025-04-16,Recorrente
+2365,Farol,2025-10-15,VIP
+2366,Farol,2025-09-19,Em Risco
+2367,Farol,2025-06-25,Recorrente
+2368,Antares,2025-06-15,Recorrente
+2369,Farol,2025-05-25,Recorrente
+2370,Farol,2025-11-26,Em Risco
+2371,Ponta Verde,2025-10-10,Em Risco
+2372,Centro,2025-02-23,Novo
+2373,Jatiúca,2025-06-27,Recorrente
+2374,Centro,2025-09-01,Recorrente
+2375,Farol,2025-12-07,VIP
+2376,Ponta Verde,2025-05-07,Recorrente
+2377,Benedito Bentes,2025-09-28,Recorrente
+2378,Ponta Verde,2025-05-12,Em Risco
+2379,Farol,2025-04-03,Novo
+2380,Ponta Verde,2025-03-14,Novo
+2381,Gruta,2025-09-05,Recorrente
+2382,Ponta Verde,2025-12-14,Recorrente
+2383,Farol,2025-09-30,Novo
+2384,Antares,2025-02-12,Novo
+2385,Gruta,2025-02-10,Recorrente
+2386,Ponta Verde,2025-06-19,Em Risco
+2387,Jatiúca,2025-07-31,Recorrente
+2388,Jatiúca,2025-06-17,Recorrente
+2389,Ponta Verde,2025-02-08,Recorrente
+2390,Antares,2025-09-02,VIP
+2391,Benedito Bentes,2025-05-31,VIP
+2392,Farol,2025-04-21,Recorrente
+2393,Jatiúca,2025-02-16,Novo
+2394,Benedito Bentes,2025-03-04,Novo
+2395,Ponta Verde,2025-08-13,Novo
+2396,Benedito Bentes,2025-03-10,Recorrente
+2397,Gruta,2025-10-26,VIP
+2398,Centro,2025-10-17,Em Risco
+2399,Jatiúca,2025-10-23,Recorrente
+2400,Ponta Verde,2025-07-22,VIP
+2401,Farol,2025-03-02,Em Risco
+2402,Antares,2025-11-14,Recorrente
+2403,Gruta,2025-11-10,Recorrente
+2404,Ponta Verde,2025-06-10,Em Risco
+2405,Farol,2025-11-27,Recorrente
+2406,Antares,2025-01-16,Em Risco
+2407,Antares,2025-12-04,Em Risco
+2408,Ponta Verde,2025-04-04,Recorrente
+2409,Gruta,2025-10-31,VIP
+2410,Benedito Bentes,2025-05-18,VIP
+2411,Benedito Bentes,2025-12-04,Recorrente
+2412,Antares,2025-02-07,Recorrente
+2413,Benedito Bentes,2025-05-07,Novo
+2414,Centro,2025-10-02,Recorrente
+2415,Antares,2025-06-13,Recorrente
+2416,Antares,2025-11-15,Novo
+2417,Farol,2025-03-18,Novo
+2418,Benedito Bentes,2025-06-23,Novo
+2419,Gruta,2025-12-24,VIP
+2420,Antares,2025-11-17,Em Risco
+2421,Gruta,2025-04-01,Em Risco
+2422,Centro,2025-08-26,Recorrente
+2423,Farol,2025-09-21,Em Risco
+2424,Ponta Verde,2025-06-28,VIP
+2425,Gruta,2025-07-28,Recorrente
+2426,Antares,2025-03-14,Recorrente
+2427,Centro,2025-04-17,Novo
+2428,Jatiúca,2025-12-11,Em Risco
+2429,Centro,2025-10-22,Recorrente
+2430,Centro,2025-10-11,Recorrente
+2431,Farol,2025-12-19,Recorrente
+2432,Ponta Verde,2025-07-01,Recorrente
+2433,Jatiúca,2025-02-06,Recorrente
+2434,Benedito Bentes,2025-05-17,Recorrente
+2435,Benedito Bentes,2025-12-04,Novo
+2436,Gruta,2025-02-25,VIP
+2437,Centro,2025-07-06,Recorrente
+2438,Farol,2025-12-07,Recorrente
+2439,Farol,2025-09-15,Recorrente
+2440,Benedito Bentes,2025-02-27,Recorrente
+2441,Gruta,2025-12-29,Recorrente
+2442,Gruta,2025-05-03,Recorrente
+2443,Gruta,2025-07-07,VIP
+2444,Jatiúca,2025-08-18,VIP
+2445,Ponta Verde,2025-06-17,Em Risco
+2446,Jatiúca,2025-04-24,Novo
+2447,Antares,2025-09-09,Recorrente
+2448,Antares,2025-04-17,Em Risco
+2449,Ponta Verde,2025-02-06,Recorrente
+2450,Benedito Bentes,2025-12-01,Novo
+2451,Ponta Verde,2025-04-02,Recorrente
+2452,Farol,2025-01-18,Novo
+2453,Antares,2025-12-20,Novo
+2454,Centro,2025-03-04,Em Risco
+2455,Centro,2025-05-30,Recorrente
+2456,Benedito Bentes,2025-05-19,Recorrente
+2457,Farol,2025-07-05,Em Risco
+2458,Jatiúca,2025-07-04,Em Risco
+2459,Farol,2025-07-24,Recorrente
+2460,Centro,2025-09-17,Recorrente
+2461,Centro,2025-08-02,VIP
+2462,Antares,2025-09-13,VIP
+2463,Farol,2025-05-15,Recorrente
+2464,Farol,2025-03-02,Em Risco
+2465,Centro,2025-12-29,Recorrente
+2466,Jatiúca,2025-11-06,Recorrente
+2467,Benedito Bentes,2025-03-29,Recorrente
+2468,Gruta,2025-11-20,Recorrente
+2469,Benedito Bentes,2025-07-26,VIP
+2470,Farol,2025-05-09,Recorrente
+2471,Benedito Bentes,2025-11-07,Novo
+2472,Centro,2025-01-03,Recorrente
+2473,Centro,2025-08-30,Recorrente
+2474,Farol,2025-05-01,Recorrente
+2475,Farol,2025-04-12,Recorrente
+2476,Gruta,2025-02-07,Recorrente
+2477,Gruta,2025-12-07,VIP
+2478,Antares,2025-05-13,Novo
+2479,Farol,2025-07-21,Recorrente
+2480,Jatiúca,2025-12-14,VIP
+2481,Benedito Bentes,2025-01-21,Recorrente
+2482,Farol,2025-08-30,Recorrente
+2483,Ponta Verde,2025-04-19,Em Risco
+2484,Antares,2025-10-30,Recorrente
+2485,Ponta Verde,2025-03-25,Novo
+2486,Centro,2025-03-24,Recorrente
+2487,Gruta,2025-10-18,Novo
+2488,Benedito Bentes,2025-03-10,Em Risco
+2489,Farol,2025-05-09,Novo
+2490,Ponta Verde,2025-07-15,VIP
+2491,Benedito Bentes,2025-05-20,VIP
+2492,Centro,2025-10-10,Novo
+2493,Gruta,2025-11-08,Recorrente
+2494,Jatiúca,2025-08-22,Novo
+2495,Antares,2025-01-23,Recorrente
+2496,Benedito Bentes,2025-06-02,Novo
+2497,Benedito Bentes,2025-10-04,Em Risco
+2498,Jatiúca,2025-03-02,Em Risco
+2499,Benedito Bentes,2025-11-15,Novo
+2500,Centro,2025-02-21,Novo
