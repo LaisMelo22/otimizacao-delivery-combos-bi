@@ -1,28 +1,14 @@
-# Otimizacao de Delivery, Combos e Eficiencia Operacional
+### 1. Visão Executiva & Margem
+Acompanhamento de **Receita Líquida (R$ 645,82 Mil)**, **Margem Líquida (61,20%)**, **Ticket Médio (R$ 53,82)** e **% de Cupons Utilizados (38,26%)**, com comparativo de faturamento vs. descontos por unidade, margem por faixa horária e tabela de rentabilidade por loja com barras de dados condicionais.
 
-Projeto ponta a ponta de analise de dados e Business Intelligence focado em operacoes de delivery e restaurantes de servico rapido (QSR). O objetivo e responder a tres perguntas de negocio essenciais para o setor: onde estao os gargalos de tempo (cozinha vs. logistica), qual e o impacto real dos cupons na margem e quais combinacoes de produtos podem aumentar o ticket medio.
+![Visão Executiva](powerbi/assets/01_visao_executiva.png)
 
-## Arquitetura do Projeto
+### 2. Funil Operacional (SLA)
+Diagnóstico de gargalos de tempo (**48,77 min** total, divididos entre preparo e entrega), **61,98% de SLA estourado**, mapa de calor (Dia × Hora) destacando horários de pico e ranking de importância das variáveis no risco de atraso.
 
-1. **Engenharia de Dados Sinteticos (`src/gerar_dados.py`)**: Script em Python para geracao de uma base realista com 12.000 pedidos, 2.500 clientes e 4 unidades, modelada em Esquema Estrela e exportada em CSV e SQLite (`data/processed/foodtech.db`).
-2. **Camada Analitica SQL (`sql/queries_negocio.sql`)**: Consultas em SQLite utilizando CTEs e Window Functions para mensurar o funil operacional, a rentabilidade de cupons, o efeito climatico no SLA e a taxa de recompra em 30 dias.
-3. **Inteligencia e Machine Learning (`notebooks/`)**: Analise de cesta de compras com algoritmo Apriori (Market Basket Analysis) para recomendacao de combos e modelo de classificacao para estimar risco de atraso. *(Em desenvolvimento)*
-4. **Visualizacao Executiva (`powerbi/`)**: Dashboard em Power BI com layout dark mode estruturado no Figma, dividido em visao executiva/margem, funil operacional (SLA) e inteligencia de combos. *(Em desenvolvimento)*
+![Funil Operacional](powerbi/assets/02_funil_operacional.png)
 
-## Estrutura de Pastas
+### 3. Inteligência de Combos & Retenção
+Recomendações de *cross-sell* via algoritmo **Apriori** (suporte, confiança e lift), **87,67% de pedidos com combo**, **95,81% de taxa de recompra (30 dias)** e **355 clientes em risco**, além de análise de cesta por categoria e gráfico de área relacionando o impacto do atraso na nota de avaliação e retenção dos clientes.
 
-```text
-otimizacao-delivery-combos-bi/
-├── data/
-│   ├── raw/
-│   └── processed/
-├── notebooks/
-├── powerbi/
-├── sql/
-│   └── queries_negocio.sql
-├── src/
-│   └── gerar_dados.py
-├── .gitignore
-├── README.md
-└── requirements.txt
-```
+![Combos e Retenção](powerbi/assets/03_combo_retencao.png)
